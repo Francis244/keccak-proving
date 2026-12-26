@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak chi AND partial-recovery frontier: width m with at most t unknown decoder coordinates iff k <= m + t",
       "targets": "SetLike.instMembership AddMonoidWithOne.toNatCast AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.chi",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4643-be0c48b6a5b7-cf0af874a06a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T20:40:36.380Z",
+      "updatedAt": "2026-12-26T20:40:43.646Z",
       "commentId": 8102374753,
       "githubAuthorId": 283084180,
       "prCreatedAt": "2026-12-26T20:12:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T20:40:43.646Z"
     },
     {
       "id": "pr-4646-03a171b78afb-a234230457f9",
