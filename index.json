@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact duplexing overhead frontier for EthLib sponge indifferentiability bounds: factor three-halves threshold (formal)",
       "targets": "EthLib.Cryptography.Sponge.duplexIndiffBound ENNReal.instZero EthLib.Cryptography.Sponge.spongeIndiffBound Preorder.toLT PartialOrder.toPreorder ENNReal.instPartialOrder Distrib.toMul CommSemiring.toSemiring ENNReal.instCommSemiring",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4639-d391844d7d43-bcd11a2d978d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T20:12:51.395Z",
+      "updatedAt": "2026-12-26T20:12:58.138Z",
       "commentId": 8101846459,
       "githubAuthorId": 283519378,
       "prCreatedAt": "2026-12-26T19:49:30Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T20:12:58.138Z"
     },
     {
       "id": "pr-4632-9106d4acf531-b638dbcdeb48",
