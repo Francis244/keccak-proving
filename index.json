@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak rho+iota lane-value sector rigidity: closed under both iff empty or all lanes (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.rho EthLib.Cryptography.Models.KeccakBits.iota lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4657-7ea1858f6f07-118d7663cfd6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T21:59:50.242Z",
+      "updatedAt": "2026-12-26T21:59:55.650Z",
       "commentId": 8103909779,
       "githubAuthorId": 350620374,
       "prCreatedAt": "2026-12-26T21:38:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T21:59:55.650Z"
     },
     {
       "id": "pr-4655-02919c6fb4f7-5905d2f21f63",
