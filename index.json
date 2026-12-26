@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Binding the packed chi table before the linear-read challenge is necessary: a two-site edit forges any read after the weights",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield EthLib.Cryptography.Models.KeccakBits.chi AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4623-9177d7401ca0-f99ee1aee8f3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51990177232",
-      "updatedAt": "2026-12-26T19:05:57.307Z",
+      "updatedAt": "2026-12-26T19:06:03.223Z",
       "commentId": 8099496550,
       "githubAuthorId": 346231504,
       "prCreatedAt": "2026-12-26T17:52:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T19:06:03.223Z"
     },
     {
       "id": "pr-4622-e66f9376cba6-c8e09a78e03a",
