@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact theta collision fiber of EthLib Keccak: theta A = theta B iff the difference is row-constant and satisfies the two-tap recurrence (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.theta EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.zcoord",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4650-4d5cd5ceb49f-dfbff35f927b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T21:06:55.690Z",
+      "updatedAt": "2026-12-26T21:07:02.491Z",
       "commentId": 8102677192,
       "githubAuthorId": 280337924,
       "prCreatedAt": "2026-12-26T20:34:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T21:07:02.491Z"
     },
     {
       "id": "pr-4648-951a40b1a977-79e91642280c",
