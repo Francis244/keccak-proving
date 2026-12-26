@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact two-lane-value sector frontier of EthLib Keccak iota: preserved iff u=v, mask zero, or mask is lane difference (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.iota EthLib.Cryptography.Models.KeccakBits.roundConstantBit lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4602-3115ec726370-654b7f85992d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51968267937",
-      "updatedAt": "2026-12-26T17:23:29.972Z",
+      "updatedAt": "2026-12-26T17:23:35.233Z",
       "commentId": 8097796883,
       "githubAuthorId": 280337924,
       "prCreatedAt": "2026-12-26T16:28:37Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T17:23:35.233Z"
     },
     {
       "id": "pr-4599-14eaf9fa00c1-b1330e090c62",
