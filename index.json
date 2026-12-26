@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Batch mixed-radix sumcheck ladder for Keccak-f traces: joint scalar frontier at 28 + 2k, 29 + 2k, 30 + 2k, 31 + 2k and 32 + 2k, with private chi extraction",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.chi EthLib.Cryptography.Hash.Keccak.State.a1 EthLib.Cryptography.Hash.Keccak.State.a2 MulZeroClass.toZero CommSemiring.toSemiring",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4660-4223293daf6c-8194dbb110e6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52016778999",
-      "updatedAt": "2026-12-26T22:40:59.616Z",
+      "updatedAt": "2026-12-26T22:41:06.332Z",
       "commentId": 8104780927,
       "githubAuthorId": 131403312,
       "prCreatedAt": "2026-12-26T22:03:52Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T22:41:06.332Z"
     },
     {
       "id": "pr-4394-f43b26895e07-605083ed344e",
