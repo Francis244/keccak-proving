@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact three-slice-value sector frontier of EthLib Keccak theta: preserved iff both differences constant or both zero column parity (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.theta EthLib.Cryptography.Models.KeccakBits.column lambda thm NeZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4644-44c0431d5809-216a98f60545.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T20:45:03.968Z",
+      "updatedAt": "2026-12-26T20:45:09.983Z",
       "commentId": 8102381530,
       "githubAuthorId": 350620374,
       "prCreatedAt": "2026-12-26T20:17:10Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T20:45:09.983Z"
     },
     {
       "id": "pr-4646-03a171b78afb-a234230457f9",
