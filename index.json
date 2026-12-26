@@ -14,19 +14,25 @@
       "verification": "verified",
       "title": "A shared 139,256,786-AND circuit for 4,096 full Keccak-256 digests with four private edits",
       "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-2571-01d24d158803-19f0b7281aa6"
       ],
       "report": "reports/pr-4608-d3e312d31d3b-ba71839a7dc7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51968267937",
-      "updatedAt": "2026-12-26T17:45:47.942Z",
+      "updatedAt": "2026-12-26T17:45:53.753Z",
       "commentId": 8098104914,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-26T16:43:06Z",
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-26T17:45:53.753Z"
     },
     {
       "id": "pr-4607-6a7e37b00af7-48232e5ef173",
