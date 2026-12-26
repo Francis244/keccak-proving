@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact pi/rho-after-iota affine iterate periods of EthLib Keccak: identity iff 24 | n for pi, iff 64 | n for rho, every round index (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.pi EthLib.Cryptography.Models.KeccakBits.iota Dvd.dvd EthLib.Cryptography.Models.KeccakBits.rho lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4654-7ff2b91401e7-81c9ec4e840a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T21:46:27.181Z",
+      "updatedAt": "2026-12-26T21:46:33.740Z",
       "commentId": 8103545037,
       "githubAuthorId": 280337924,
       "prCreatedAt": "2026-12-26T21:20:07Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T21:46:33.740Z"
     },
     {
       "id": "pr-4653-b37516218e29-7d87ec7c67d7",
