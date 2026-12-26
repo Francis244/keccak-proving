@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Sharp two- and three-word gather bounds for Keccak GKR witnesses with a shared reference",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.bit Min.min EthLib.Cryptography.Hash.Keccak.pi EthLib.Cryptography.Hash.Keccak.rho EthLib.Cryptography.Hash.Keccak.theta EthLib.Cryptography.Hash.Keccak.round",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4634-a6ff3e0bb8e2-5eeac61bc241.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T19:54:38.238Z",
+      "updatedAt": "2026-12-26T19:54:45.180Z",
       "commentId": 8101415872,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-26T19:21:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T19:54:45.180Z"
     },
     {
       "id": "pr-4637-adf9c113e114-67a4aa63f22a",
