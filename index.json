@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak one-call preimage: forward query beats inverse iff z<=f and f<N, exact value (formal)",
       "targets": "FinEnum.card FinEnum.instFintype EthLib.Cryptography.LazyPermutation.PermComp EthLib.Cryptography.LazyPermutation.preimageAdvantage OracleComp.IsQueryBoundP OracleSpec.instHAddSum EthLib.Cryptography.LazyPermutation.PermSpec",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4665-93ed962c3fe3-fe65a6bb48b1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52023739448",
-      "updatedAt": "2026-12-26T23:52:17.999Z",
+      "updatedAt": "2026-12-26T23:52:23.892Z",
       "commentId": 8104971554,
       "githubAuthorId": 246672500,
       "prCreatedAt": "2026-12-26T22:29:27Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T23:52:23.892Z"
     },
     {
       "id": "pr-3617-9d415fd09fc4-1f89dd7c383b",
