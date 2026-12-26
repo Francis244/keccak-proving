@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact absorb image frontier of EthLib Keccak: reachable states are exactly the capacity-fixed coset (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.Block EthLib.Cryptography.Models.KeccakBits.absorb EthLib.Cryptography.Models.KeccakBits.index lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4638-f4d99b8baef4-4d5d09e7c5a2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T20:10:04.479Z",
+      "updatedAt": "2026-12-26T20:10:09.724Z",
       "commentId": 8101728943,
       "githubAuthorId": 280337924,
       "prCreatedAt": "2026-12-26T19:45:36Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T20:10:09.724Z"
     },
     {
       "id": "pr-4632-9106d4acf531-b638dbcdeb48",
