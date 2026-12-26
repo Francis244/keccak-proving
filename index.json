@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact mask-identification query frontier of Keccak chi components: five queries and a parity obstruction (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.chi EthLib.Cryptography.Hash.Keccak.State.a1 EthLib.Cryptography.Hash.Keccak.State.a2 SetLike.instMembership MulZeroClass.toZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4630-edeed6cb9854-c1c064574368.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T19:32:37.968Z",
+      "updatedAt": "2026-12-26T19:32:43.313Z",
       "commentId": 8100813697,
       "githubAuthorId": 283519378,
       "prCreatedAt": "2026-12-26T18:57:53Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T19:32:43.313Z"
     },
     {
       "id": "pr-4628-7779f0578513-95931faeada7",
