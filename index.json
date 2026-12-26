@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak theta graph equations: degree-d system exists iff d*m >= 1600, quadratic optimum 800 (formal)",
       "targets": "MulZeroClass.toZero CommSemiring.toSemiring CommRing.toCommSemiring EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.theta Semiring.toAddCommMonoid Distrib.toMul CommRing.toCommMonoid AddMonoidWithOne.toOne",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4649-63689acd88e8-b2379e3aeb35.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T21:02:55.342Z",
+      "updatedAt": "2026-12-26T21:03:01.233Z",
       "commentId": 8102683104,
       "githubAuthorId": 246672500,
       "prCreatedAt": "2026-12-26T20:34:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T21:03:01.233Z"
     },
     {
       "id": "pr-4648-951a40b1a977-79e91642280c",
