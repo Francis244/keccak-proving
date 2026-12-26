@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact fixed-point count of Keccak iota-after-chi suffix: 2^(320+w) by round-constant weight",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.iota EthLib.Cryptography.Models.KeccakBits.chi NPow.toPow Monoid.toNPow EthLib.Cryptography.Models.KeccakBits.roundConstantBit lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4609-3519d47fbb36-59f4c28f013f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51985233337",
-      "updatedAt": "2026-12-26T18:25:01.775Z",
+      "updatedAt": "2026-12-26T18:25:07.144Z",
       "commentId": 8098166170,
       "githubAuthorId": 279905927,
       "prCreatedAt": "2026-12-26T16:45:19Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T18:25:07.144Z"
     },
     {
       "id": "pr-4613-8592a711342f-ada34d10d32a",
