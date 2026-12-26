@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Iota round constants: full affine span, no annihilator, trivial rotation stabiliser",
       "targets": "EthLib.Cryptography.Hash.Keccak.ROUNDS EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.iota lambda ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4546-8b1f8bcc4339-e45088b06e8e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51984955926",
-      "updatedAt": "2026-12-26T18:07:36.061Z",
+      "updatedAt": "2026-12-26T18:07:43.136Z",
       "commentId": 8091294181,
       "githubAuthorId": 96245004,
       "prCreatedAt": "2026-12-26T09:34:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T18:07:43.136Z"
     },
     {
       "id": "pr-4394-f43b26895e07-605083ed344e",
