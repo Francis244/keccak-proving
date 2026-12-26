@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak chi^2 adaptive affine guessing: exactly 4/row, 3 advice bits suffice",
       "targets": "EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.State lambda ite thm NeZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4628-7779f0578513-95931faeada7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T19:30:46.872Z",
+      "updatedAt": "2026-12-26T19:30:53.370Z",
       "commentId": 8100642686,
       "githubAuthorId": 350620374,
       "prCreatedAt": "2026-12-26T18:32:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T19:30:53.370Z"
     },
     {
       "id": "pr-4627-32054d5c39b3-6b24cd46bc85",
