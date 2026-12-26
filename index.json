@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact modulus frontier for the Keccak chi row lift: bijective over ZMod n iff n is 1 or 2, constant-row collision otherwise",
       "targets": "Distrib.toAdd CommSemiring.toSemiring CommRing.toCommSemiring Distrib.toMul SubNegMonoid.toSub AddGroup.toSubNegMonoid AddGroupWithOne.toAddGroup Ring.toAddGroupWithOne CommRing.toRing AddMonoidWithOne.toOne",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4635-aa33de77f285-c38cc382cb66.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T19:56:49.857Z",
+      "updatedAt": "2026-12-26T19:56:57.402Z",
       "commentId": 8101537666,
       "githubAuthorId": 280403791,
       "prCreatedAt": "2026-12-26T19:33:56Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T19:56:57.402Z"
     },
     {
       "id": "pr-4634-a6ff3e0bb8e2-5eeac61bc241",
