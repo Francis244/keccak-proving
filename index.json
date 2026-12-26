@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact width and depth for mixed-length EthLib Keccak-256 round grids with single-use neighbor links",
       "targets": "EthLib.Cryptography.Hash.Keccak.ROUNDS EthLib.Cryptography.Hash.Keccak.blockCount EthLib.Cryptography.Hash.Keccak.RATE_256 EthLib.Cryptography.Hash.Keccak.DIGEST_LEN_256 EthLib.Cryptography.Hash.Keccak.keccak256",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4633-9d51a93a2a05-869a105d6abc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T19:47:53.842Z",
+      "updatedAt": "2026-12-26T19:47:59.423Z",
       "commentId": 8101201184,
       "githubAuthorId": 146405891,
       "prCreatedAt": "2026-12-26T19:09:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T19:47:59.423Z"
     },
     {
       "id": "pr-4635-aa33de77f285-c38cc382cb66",
