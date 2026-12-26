@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Nondeterministic auxiliaries cannot cheapen Keccak chi quadratic systems below seven equations per two rows",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.xy Semiring.toAddCommMonoid CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Distrib.toMul",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4626-6735b5dac974-83edc06e4eac.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51992538117",
-      "updatedAt": "2026-12-26T19:27:12.372Z",
+      "updatedAt": "2026-12-26T19:27:17.985Z",
       "commentId": 8100128725,
       "githubAuthorId": 346231504,
       "prCreatedAt": "2026-12-26T18:16:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T19:27:17.985Z"
     },
     {
       "id": "pr-4630-edeed6cb9854-c1c064574368",
