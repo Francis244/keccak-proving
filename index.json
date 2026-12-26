@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Directional one-call collision frontier: inverse calls pay only K, forward only fibre birthday",
       "targets": "Function.Injective SetLike.instMembership FinEnum.instFintype EthLib.Cryptography.LazyPermutation.PermComp OracleComp.IsQueryBoundP OracleSpec.instHAddSum EthLib.Cryptography.LazyPermutation.PermSpec FinEnum.decEq DivInvMonoid.toDiv",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4619-83956491c87c-a7cc7a711d33.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51988252148",
-      "updatedAt": "2026-12-26T18:50:09.652Z",
+      "updatedAt": "2026-12-26T18:50:16.054Z",
       "commentId": 8099062727,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-26T17:30:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T18:50:16.054Z"
     },
     {
       "id": "pr-4618-15522657471e-0bf4ba5fdab9",
