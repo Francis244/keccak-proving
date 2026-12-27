@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact hash-cost monotonicity frontier for EthLib sponge indifferentiability: raising hash cost preserves bound iff k<=k' (formal)",
       "targets": "EthLib.Cryptography.Indifferentiability.Indifferentiable FinEnum.SampleableType FinEnum ENNReal lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4796-67a6ebec211e-8102098d2adc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52159708013",
-      "updatedAt": "2026-12-27T21:10:38.856Z",
+      "updatedAt": "2026-12-27T21:10:46.796Z",
       "commentId": 8129872798,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-27T20:34:20Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T21:10:46.796Z"
     },
     {
       "id": "pr-4795-226ce290e942-2daafe606bac",
