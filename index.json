@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact monotone-saturation frontier for EthLib sponge exact term: strict increase iff N<2^c, equals 1 iff N>=2^c (formal)",
       "targets": "ENNReal.instLE EthLib.Cryptography.Indifferentiability.spongeExact Preorder.toLT PartialOrder.toPreorder ENNReal.instPartialOrder NPow.toPow Monoid.toNPow ENNReal.instOne ENNReal.instZero ENNReal",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4777-fc3721d15597-fd3f3240db3e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52131887052",
-      "updatedAt": "2026-12-27T17:30:42.935Z",
+      "updatedAt": "2026-12-27T17:30:49.884Z",
       "commentId": 8125124911,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-27T16:33:06Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T17:30:49.884Z"
     },
     {
       "id": "pr-3632-9371853da46d-aa898fb753e7",
