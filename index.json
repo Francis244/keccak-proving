@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Challenge alphabet, not field size, prices Hyrax fold soundness: s^-24 alphabet and (31/q)^24 power-challenge bounds for 24 Keccak rounds (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.ROUNDS MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield SetLike.instMembership NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4698-514e3e950103-e16ca81f4aa7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52043306930",
-      "updatedAt": "2026-12-27T03:23:14.477Z",
+      "updatedAt": "2026-12-27T03:23:20.938Z",
       "commentId": 8110284627,
       "githubAuthorId": 350620374,
       "prCreatedAt": "2026-12-27T02:53:20Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T03:23:20.938Z"
     },
     {
       "id": "pr-4699-fdefa92aa33f-a6289f242d59",
