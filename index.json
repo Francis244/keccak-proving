@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "An order-independent sponge transcript extractor: sound and complete on the edge set, strictly stronger than replay (formal)",
       "targets": "EthLib.Cryptography.Sponge.PermEntry EthLib.Cryptography.Sponge.SpongeState EthLib.Cryptography.Sponge.absorbAll EthLib.Cryptography.Sponge.absorb EthLib.Cryptography.Sponge.transcriptPathsWith lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4801-f484c3c47c3f-ef4c0377af1f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52177139402",
-      "updatedAt": "2026-12-27T22:34:48.130Z",
+      "updatedAt": "2026-12-27T22:34:54.308Z",
       "commentId": 8131862442,
       "githubAuthorId": 350620374,
       "prCreatedAt": "2026-12-27T22:17:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T22:34:54.308Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
