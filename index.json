@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact Lamport key-reuse forgery frontier over pinned EthLib keccak256: revealed preimages sign exactly coordinatewise mixes unless a secret-pair digest…",
       "targets": "EthLib.Cryptography.Models.KeccakBits.keccak256 lambda Name Candidate LamportReuse verify",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4677-d4ef529769b1-95d0f3d5dd35.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52023739448",
-      "updatedAt": "2026-12-27T01:08:35.211Z",
+      "updatedAt": "2026-12-27T01:08:42.354Z",
       "commentId": 8107066430,
       "githubAuthorId": 282213139,
       "prCreatedAt": "2026-12-27T00:04:33Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T01:08:42.354Z"
     },
     {
       "id": "pr-4680-5bfa2b5bf03f-2737e6086faf",
