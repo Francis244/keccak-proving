@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Pad10*1 single-bit flip trichotomy: same, longer, or shorter message exactly by flip position",
       "targets": "EthLib.Cryptography.Hash.Keccak.pad EthLib.Base.byteAtOrZero lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4776-c855bc6e7d8e-efd11b2aa0af.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52131887052",
-      "updatedAt": "2026-12-27T17:25:45.649Z",
+      "updatedAt": "2026-12-27T17:25:52.527Z",
       "commentId": 8125111635,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-27T16:31:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T17:25:52.527Z"
     },
     {
       "id": "pr-4777-fc3721d15597-fd3f3240db3e",
