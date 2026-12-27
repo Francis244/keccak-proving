@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact AsksOnce frontier for EthLib sponge indifferentiability: AsksOnce iff uniform romGame random-oracle query bound for all games and start states (formal)",
       "targets": "EthLib.Cryptography.LazyPermutation.PermSpec EthLib.Cryptography.Indifferentiability.RomSpec EthLib.Cryptography.Indifferentiability.AsksOnce OracleSpec.ofFn EthLib.Cryptography.Indifferentiability.GameSpec",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4763-fec2ee7c394c-58f3d9a4d812.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52111299072",
-      "updatedAt": "2026-12-27T13:48:40.451Z",
+      "updatedAt": "2026-12-27T13:48:46.474Z",
       "commentId": 8121561817,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-27T13:33:59Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T13:48:46.474Z"
     },
     {
       "id": "pr-4727-19905f8b33f4-86f78b93ac1f",
