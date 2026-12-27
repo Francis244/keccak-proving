@@ -15,7 +15,7 @@
       "title": "Sharing early products along a forest of requested pairs in a full Keccak-256 circuit",
       "targets": "Preorder.toLE PartialOrder.toPreorder SetLike.instMembership AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring",
       "status": "credited",
-      "points": "380",
+      "points": "444",
       "walletTotalPoints": {
         "impact_points": "31",
         "initial_points": "3119",
@@ -36,15 +36,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "64",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-4595-b3546c267029-17c0c88b5f42",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "31",
+        "returned_points": "64",
         "allocations": [
           {
             "band": 1,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-4595-b3546c267029-17c0c88b5f42.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52023739448",
-      "updatedAt": "2026-12-27T00:33:29.806Z",
+      "updatedAt": "2026-12-27T00:33:37.448Z",
       "commentId": 8097128849,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-26T15:54:44Z",
