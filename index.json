@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "All-characteristic degree-2 Keccak-f[1600] frontier: universal 24-round arithmetization, chi^2 diagonal obstruction, and 1,600-bit single-round collapse",
       "targets": "EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.zcoord EthLib.Cryptography.Models.KeccakBits.round Distrib.toAdd CommSemiring.toSemiring CommRing.toCommSemiring",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4707-298d69b23820-e4fb2dfa77f8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52052434061",
-      "updatedAt": "2026-12-27T04:28:58.000Z",
+      "updatedAt": "2026-12-27T04:29:08.598Z",
       "commentId": 8111296857,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-27T03:55:15Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T04:29:08.598Z"
     },
     {
       "id": "pr-4706-80cb652c3715-f2d72bdfb7e4",
