@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "pr-4482-427528021bde-e69f97c1c547",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 4482,
+      "head": "427528021bde3f56852691791e26b08353a5dd1e",
+      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Keccak-256 on private batched reads with shared pair products before per-job suffixes",
+      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
+      "status": "credited",
+      "points": "260",
+      "walletTotalPoints": {
+        "impact_points": "31",
+        "initial_points": "2359",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2390",
+        "problem": "keccak-proving",
+        "returned_points": "79",
+        "total_award_budgets": "391800",
+        "total_awarded": "387135",
+        "total_impact_points": "8935",
+        "total_initial_points": "378200",
+        "total_note_points": "10575",
+        "total_reserved_points": "4665",
+        "total_returned_points": "64945",
+        "transferable": false
+      },
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-4482-427528021bde-e69f97c1c547",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-4181-09d661f32a59-1b5552c478c4",
+            "points": "21",
+            "reason_excerpt": "Concrete reuse appears in the downstream proof: whole instantiates SharedReads.result on a full, zero-offset, fixed-length window, and hashJobs applies SharedReads.transfer to substitute nonlinear routed records and suffixes while preserving earlier wires and outputs. This provides useful hash-circuit and composition infrastructure, not merely a citation or import. However, the specialized sparse-window and shared-selector routing is not substantively reused; the whole-window specialization supplies established sponge infrastructure that is replaceable by a fixed-length circuit and transfer co",
+            "reason_hash": "1c492a35d7b1095e4a777eb1e4f3ecedaeb611128153e369788e2a6019c7c73c"
+          }
+        ],
+        "reason": "Award one band, paying 21 points from the existing 65-point reserve. The evidence supports actual infrastructure reuse but not unusually strong dependence on the earlier contribution's distinctive mathematics. No separate award or recursive attribution is made for inherited components, and no additional allocation is justified by artificial splitting, duplication, or circular attribution. The remaining 44 reserve points return to the downstream contributor; the existing 260-point upfront payout remains unchanged."
+      },
+      "dependencies": [
+        "pr-4181-09d661f32a59-1b5552c478c4"
+      ],
+      "report": "reports/pr-4482-427528021bde-e69f97c1c547.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52023739448",
+      "updatedAt": "2026-12-27T00:26:57.700Z",
+      "commentId": 8083847035,
+      "githubAuthorId": 32936676,
+      "prCreatedAt": "2026-12-26T03:47:57Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T06:20:25.084Z"
+    },
+    {
       "id": "pr-4355-ab8789853d54-172895e7adbd",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -9986,74 +10054,6 @@
       "failureKind": "intake-trivial",
       "needsResume": false,
       "decidedAt": "2026-12-26T06:29:09.023Z"
-    },
-    {
-      "id": "pr-4482-427528021bde-e69f97c1c547",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 4482,
-      "head": "427528021bde3f56852691791e26b08353a5dd1e",
-      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Keccak-256 on private batched reads with shared pair products before per-job suffixes",
-      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "credited",
-      "points": "260",
-      "walletTotalPoints": {
-        "impact_points": "31",
-        "initial_points": "2359",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2390",
-        "problem": "keccak-proving",
-        "returned_points": "79",
-        "total_award_budgets": "391800",
-        "total_awarded": "387135",
-        "total_impact_points": "8935",
-        "total_initial_points": "378200",
-        "total_note_points": "10575",
-        "total_reserved_points": "4665",
-        "total_returned_points": "64945",
-        "transferable": false
-      },
-      "awardBudget": "325",
-      "initialPaid": "260",
-      "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-4482-427528021bde-e69f97c1c547",
-        "status": "provisional",
-        "budget": 65,
-        "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-4181-09d661f32a59-1b5552c478c4",
-            "points": "21",
-            "reason_excerpt": "Concrete reuse appears in the downstream proof: whole instantiates SharedReads.result on a full, zero-offset, fixed-length window, and hashJobs applies SharedReads.transfer to substitute nonlinear routed records and suffixes while preserving earlier wires and outputs. This provides useful hash-circuit and composition infrastructure, not merely a citation or import. However, the specialized sparse-window and shared-selector routing is not substantively reused; the whole-window specialization supplies established sponge infrastructure that is replaceable by a fixed-length circuit and transfer co",
-            "reason_hash": "1c492a35d7b1095e4a777eb1e4f3ecedaeb611128153e369788e2a6019c7c73c"
-          }
-        ],
-        "reason": "Award one band, paying 21 points from the existing 65-point reserve. The evidence supports actual infrastructure reuse but not unusually strong dependence on the earlier contribution's distinctive mathematics. No separate award or recursive attribution is made for inherited components, and no additional allocation is justified by artificial splitting, duplication, or circular attribution. The remaining 44 reserve points return to the downstream contributor; the existing 260-point upfront payout remains unchanged."
-      },
-      "dependencies": [
-        "pr-4181-09d661f32a59-1b5552c478c4"
-      ],
-      "report": "reports/pr-4482-427528021bde-e69f97c1c547.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51901755487",
-      "updatedAt": "2026-12-26T06:22:14.631Z",
-      "commentId": 8083847035,
-      "githubAuthorId": 32936676,
-      "prCreatedAt": "2026-12-26T03:47:57Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-26T06:20:25.084Z"
     },
     {
       "id": "pr-4480-278d57245e0e-6f9edfda37fc",
