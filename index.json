@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Path face-algebra RMFE capacity is exactly 2m+2: cubic Stanley-Reisner algebra of a path packs Keccak chi AND channels iff k<=2m+2",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.chi EthLib.Cryptography.Hash.Keccak.State.a1 EthLib.Cryptography.Hash.Keccak.State.a2 lambda induct all Contribution ctors isRec",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4716-f6a7519a8a92-68846b4330bb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52052434061",
-      "updatedAt": "2026-12-27T05:38:31.144Z",
+      "updatedAt": "2026-12-27T05:38:36.859Z",
       "commentId": 8112774100,
       "githubAuthorId": 280337100,
       "prCreatedAt": "2026-12-27T05:22:56Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T05:38:36.859Z"
     },
     {
       "id": "pr-3636-d8a0d2ecd947-4adeb50d7491",
