@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact Keccak-256 digest-lane fiber transfer: length-n lane-form preimage fibers have the byte-digest cardinal (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.Lanes4 EthLib.Cryptography.Hash.Keccak.keccak256ToLanes EthLib.Cryptography.Hash.Keccak.DIGEST_LEN_256 EthLib.Cryptography.Hash.Keccak.keccak256 EthLib.Cryptography.Hash.Keccak.Lanes4.bytes Cardinal lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4802-3aa3fdc3d0ed-daafd594c310.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52177139402",
-      "updatedAt": "2026-12-27T22:56:01.495Z",
+      "updatedAt": "2026-12-27T22:56:07.756Z",
       "commentId": 8132165604,
       "githubAuthorId": 280393744,
       "prCreatedAt": "2026-12-27T22:34:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T22:56:07.756Z"
     },
     {
       "id": "pr-3602-69b245779dc4-c890464d23d7",
