@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact lane-threshold frontier of EthLib Keccak rho: preserved iff every non-origin lane is constant (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.zcoord EthLib.Cryptography.Models.KeccakBits.rho",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4729-29a380ee1938-2bb943012028.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52070456137",
-      "updatedAt": "2026-12-27T07:35:10.253Z",
+      "updatedAt": "2026-12-27T07:35:16.520Z",
       "commentId": 8113924957,
       "githubAuthorId": 280337924,
       "prCreatedAt": "2026-12-27T06:32:28Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T07:35:16.520Z"
     },
     {
       "id": "pr-3690-9042bd39ae8b-e99473e227b5",
