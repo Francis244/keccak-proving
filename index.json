@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact cross-variant pad10*1 collision frontier, EthLib Keccak-256/512: common length multiple of 1224, sharp at 1223 bytes (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.pad EthLib.Cryptography.Hash.Keccak.RATE_256 EthLib.Cryptography.Hash.Keccak.RATE_512 Dvd.dvd EthLib.Cryptography.Hash.Keccak.blockCount",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4718-a6f9cfe31ded-46bd0fd2ef8f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52052434061",
-      "updatedAt": "2026-12-27T06:07:32.581Z",
+      "updatedAt": "2026-12-27T06:07:38.362Z",
       "commentId": 8113123889,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-27T05:43:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T06:07:38.362Z"
     },
     {
       "id": "pr-3664-d202a1025349-8aba9e40d859",
