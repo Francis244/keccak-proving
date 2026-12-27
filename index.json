@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact shear-sector frontier of EthLib Keccak pi: preserved iff slice-constant away from the free origin lane (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.pi lambda ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4669-13566bebe0dd-bb1814cc1bea.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52023739448",
-      "updatedAt": "2026-12-27T00:08:14.644Z",
+      "updatedAt": "2026-12-27T00:08:21.784Z",
       "commentId": 8105098880,
       "githubAuthorId": 280337924,
       "prCreatedAt": "2026-12-26T22:37:29Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T00:08:21.784Z"
     },
     {
       "id": "pr-3664-d202a1025349-8aba9e40d859",
