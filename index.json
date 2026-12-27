@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact minimal dependency-set frontier for EthLib Keccak lambda output bit: dependency iff lambdaSupport containment, 11 reads sharp (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State SetLike.instMembership EthLib.Cryptography.Hash.Keccak.State.bit EthLib.Cryptography.Hash.Keccak.lambda Preorder.toLE PartialOrder.toPreorder EthLib.Cryptography.Hash.Keccak.lambdaSupport lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4781-8fef6a391703-689e55dd3466.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52131887052",
-      "updatedAt": "2026-12-27T18:07:45.889Z",
+      "updatedAt": "2026-12-27T18:07:52.221Z",
       "commentId": 8126665913,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-27T17:45:28Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T18:07:52.221Z"
     },
     {
       "id": "pr-3664-d202a1025349-8aba9e40d859",
