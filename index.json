@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "One-query self-feedback collision: exact advantage and fixed-point defect",
       "targets": "FinEnum.card FinEnum.instFintype EthLib.Cryptography.LazyPermutation.PermComp EthLib.Cryptography.LazyPermutation.collisionAdvantage OracleComp.IsQueryBoundP OracleSpec.instHAddSum EthLib.Cryptography.LazyPermutation.PermSpec",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4714-3b42da5f9bd8-fee1a3df4816.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52052434061",
-      "updatedAt": "2026-12-27T05:20:53.338Z",
+      "updatedAt": "2026-12-27T05:20:59.799Z",
       "commentId": 8112446781,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-27T05:00:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T05:20:59.799Z"
     },
     {
       "id": "pr-3623-80cdc7243697-a250682a410d",
