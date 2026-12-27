@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "pr-4260-4ea512d74f2f-0f3bdc734142",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 4260,
+      "head": "4ea512d74f2f006892039e0e303f3d81a91d9b82",
+      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Keccak-256 after private batch selection with 256 ANDs per independent routing row",
+      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "31",
+        "initial_points": "1979",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2010",
+        "problem": "keccak-proving",
+        "returned_points": "79",
+        "total_award_budgets": "375325",
+        "total_awarded": "370755",
+        "total_impact_points": "8935",
+        "total_initial_points": "361820",
+        "total_note_points": "10575",
+        "total_reserved_points": "4570",
+        "total_returned_points": "61745",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-4260-4ea512d74f2f-0f3bdc734142",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-3284-dc6ef9ba1bcf-27e72a64b781",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse is demonstrated by the downstream proof's application of PrivateLength.result to every source message, followed by chronological collection of those circuits. The dependency supplies complete private-length hashing correctness and the exact per-message bounds inherited in H. Its bounded evidence states that one circuit handles the first min(length,N) bytes with unrestricted unused buffer bits and 'no externally supplied threshold or endpoint flags.' Replacing this dependency would require another construction proving these private-length, padding, readout and cost guarantees,",
+            "reason_hash": "ba4a66a3c8dec0c7990c6558aba64bead059e5fe1a31f1abf772b3d1e8552d39"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. Verified proof-body use is supported by a concrete mathematical role beyond citation or import. The evidence distinguishes the inherited private-length hashing construction from the downstream post-hash routing extension, supporting one dependency award without duplicate or circular credit. It does not demonstrate unusually strong impact warranting band3. The remaining 15 reserve points return to the downstream contributor; the existing 180-point upfront payout and fixed 225-point total budget remain unchanged. No recursiv"
+      },
+      "dependencies": [
+        "pr-3284-dc6ef9ba1bcf-27e72a64b781"
+      ],
+      "report": "reports/pr-4260-4ea512d74f2f-0f3bdc734142.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52023739448",
+      "updatedAt": "2026-12-27T00:21:11.559Z",
+      "commentId": 8058819714,
+      "githubAuthorId": 32936676,
+      "prCreatedAt": "2026-12-25T06:46:44Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-25T08:35:00.597Z"
+    },
+    {
       "id": "pr-4181-09d661f32a59-1b5552c478c4",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -18192,74 +18260,6 @@
       "prCreatedAt": "2026-12-25T07:02:54Z",
       "needsResume": false,
       "decidedAt": "2026-12-25T08:39:42.832Z"
-    },
-    {
-      "id": "pr-4260-4ea512d74f2f-0f3bdc734142",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 4260,
-      "head": "4ea512d74f2f006892039e0e303f3d81a91d9b82",
-      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Keccak-256 after private batch selection with 256 ANDs per independent routing row",
-      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "31",
-        "initial_points": "1979",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2010",
-        "problem": "keccak-proving",
-        "returned_points": "79",
-        "total_award_budgets": "375325",
-        "total_awarded": "370755",
-        "total_impact_points": "8935",
-        "total_initial_points": "361820",
-        "total_note_points": "10575",
-        "total_reserved_points": "4570",
-        "total_returned_points": "61745",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-4260-4ea512d74f2f-0f3bdc734142",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-3284-dc6ef9ba1bcf-27e72a64b781",
-            "points": "30",
-            "reason_excerpt": "Substantive reuse is demonstrated by the downstream proof's application of PrivateLength.result to every source message, followed by chronological collection of those circuits. The dependency supplies complete private-length hashing correctness and the exact per-message bounds inherited in H. Its bounded evidence states that one circuit handles the first min(length,N) bytes with unrestricted unused buffer bits and 'no externally supplied threshold or endpoint flags.' Replacing this dependency would require another construction proving these private-length, padding, readout and cost guarantees,",
-            "reason_hash": "ba4a66a3c8dec0c7990c6558aba64bead059e5fe1a31f1abf772b3d1e8552d39"
-          }
-        ],
-        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. Verified proof-body use is supported by a concrete mathematical role beyond citation or import. The evidence distinguishes the inherited private-length hashing construction from the downstream post-hash routing extension, supporting one dependency award without duplicate or circular credit. It does not demonstrate unusually strong impact warranting band3. The remaining 15 reserve points return to the downstream contributor; the existing 180-point upfront payout and fixed 225-point total budget remain unchanged. No recursiv"
-      },
-      "dependencies": [
-        "pr-3284-dc6ef9ba1bcf-27e72a64b781"
-      ],
-      "report": "reports/pr-4260-4ea512d74f2f-0f3bdc734142.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/51734635590",
-      "updatedAt": "2026-12-25T08:37:21.455Z",
-      "commentId": 8058819714,
-      "githubAuthorId": 32936676,
-      "prCreatedAt": "2026-12-25T06:46:44Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-25T08:35:00.597Z"
     },
     {
       "id": "pr-4258-66b9568a3f0d-0fce82752782",
