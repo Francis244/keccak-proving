@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact simulator-query frontier for EthLib sponge indifferentiability: k queries per permutation call give kN image queries (formal)",
       "targets": "EthLib.Cryptography.Indifferentiability.WithinCost EthLib.Cryptography.Indifferentiability.AsksOnce OracleSpec.ofFn OracleComp.IsQueryBoundP EthLib.Cryptography.Indifferentiability.RomSpec EthLib.Cryptography.Indifferentiability.romGame",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4772-1178d2015da8-c1bce69a5b02.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52131887052",
-      "updatedAt": "2026-12-27T16:03:58.410Z",
+      "updatedAt": "2026-12-27T16:04:05.608Z",
       "commentId": 8123988606,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-27T15:36:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T16:04:05.608Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
