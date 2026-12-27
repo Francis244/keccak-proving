@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact normalization frontier for EthLib sponge-indifferentiability bound: eps(0)=0 and eps<=1 wlog, iff (formal)",
       "targets": "EthLib.Cryptography.Indifferentiability.Indifferentiable ENNReal.instZero Min.min ENNReal.instMin ENNReal.instOne FinEnum SampleableType ENNReal lambda ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4792-2fad43a6f15e-ba2708da64b1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52159708013",
-      "updatedAt": "2026-12-27T20:23:04.899Z",
+      "updatedAt": "2026-12-27T20:23:11.219Z",
       "commentId": 8129135745,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-27T19:55:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T20:23:11.219Z"
     },
     {
       "id": "pr-4181-09d661f32a59-1b5552c478c4",
