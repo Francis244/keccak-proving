@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Known-rate lambda readout recovers Keccak capacity exactly, with dual 64-bit diagonal blind spots",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.get EthLib.Cryptography.Hash.Keccak.lambda EthLib.Cryptography.Hash.Keccak.instXorOpState EthLib.Cryptography.Hash.Keccak.State.xorLane",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4794-a8f0b94f1445-45c586a6ee98.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52159708013",
-      "updatedAt": "2026-12-27T20:40:56.093Z",
+      "updatedAt": "2026-12-27T20:41:03.090Z",
       "commentId": 8129642780,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-27T20:19:32Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T20:41:03.090Z"
     },
     {
       "id": "pr-4792-2fad43a6f15e-ba2708da64b1",
