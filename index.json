@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak chi all-conditions differential: never biased, determinism iff live inputs fixed (formal)",
       "targets": "Pi.instFintype EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.xy lambda forall_prop_decidable",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4713-56c6cc83778d-658a84df6e3e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52052434061",
-      "updatedAt": "2026-12-27T05:11:17.225Z",
+      "updatedAt": "2026-12-27T05:11:22.231Z",
       "commentId": 8112341935,
       "githubAuthorId": 246672500,
       "prCreatedAt": "2026-12-27T04:55:19Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T05:11:22.231Z"
     },
     {
       "id": "pr-3620-842afdf15f9e-a1cba0b72a3b",
