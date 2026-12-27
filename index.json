@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Independent concatenation squares, cascade and reuse do not: combiner frontier",
       "targets": "FinEnum.card FinEnum.instFintype EthLib.Cryptography.LazyPermutation.collisionAdvantage EthLib.Cryptography.LazyPermutation.PermComp PFunctor.FreeM.instPure OracleSpec.toPFunctor OracleSpec.instHAddSum",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4757-f1f7962a7dc8-1b552987a258.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52085696220",
-      "updatedAt": "2026-12-27T11:19:39.774Z",
+      "updatedAt": "2026-12-27T11:19:45.286Z",
       "commentId": 8118764177,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-27T11:01:54Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T11:19:45.286Z"
     },
     {
       "id": "pr-4756-9c08f8237283-8b118a906779",
