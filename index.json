@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact prime-field Keccak-f[1600] implicit AIR: ceil((k+1)/2) parity barrier, carry-free prime threshold, degree-2 chi, and zero-Booleanity soundness",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State MulZeroClass.toZero CommSemiring.toSemiring CommRing.toCommSemiring AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne CommRing.toRing SubNegMonoid.toSub",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4708-7f44cea086a8-0e9bff03779e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52052434061",
-      "updatedAt": "2026-12-27T04:34:06.170Z",
+      "updatedAt": "2026-12-27T04:34:13.141Z",
       "commentId": 8111300508,
       "githubAuthorId": 10135872,
       "prCreatedAt": "2026-12-27T03:55:33Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T04:34:13.141Z"
     },
     {
       "id": "pr-3602-69b245779dc4-c890464d23d7",
