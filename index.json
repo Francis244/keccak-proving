@@ -15,7 +15,7 @@
       "title": "Keccak-f[1600] native lambda wiring tensor and GKR terminal evaluator rank interval sharpened to [60, 72] over every nontrivial commutative ring",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne CommRing.toRing EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.bit EthLib.Cryptography.Hash.Keccak.lambda EthLib.Cryptography.Hash.Keccak.bitIndex",
       "status": "credited",
-      "points": "520",
+      "points": "564",
       "walletTotalPoints": {
         "impact_points": "31",
         "initial_points": "3639",
@@ -36,15 +36,15 @@
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "44",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-4596-7cea91601081-27c3b9c782e9",
-        "status": "provisional",
+        "status": "settled",
         "budget": 130,
         "band_points": 43,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "86",
+        "returned_points": "44",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-4596-7cea91601081-27c3b9c782e9.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52023739448",
-      "updatedAt": "2026-12-27T00:34:59.329Z",
+      "updatedAt": "2026-12-27T00:35:08.022Z",
       "commentId": 8097166363,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-26T15:56:39Z",
