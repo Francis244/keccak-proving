@@ -15,7 +15,7 @@
       "title": "Keccak-256 batches with independent private lengths via unmasked checkpoints",
       "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
       "status": "credited",
-      "points": "120",
+      "points": "130",
       "walletTotalPoints": {
         "impact_points": "31",
         "initial_points": "2099",
@@ -36,15 +36,15 @@
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "10",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-4355-ab8789853d54-172895e7adbd",
-        "status": "provisional",
+        "status": "settled",
         "budget": 30,
         "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "20",
+        "returned_points": "10",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-4355-ab8789853d54-172895e7adbd.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52023739448",
-      "updatedAt": "2026-12-27T00:26:30.447Z",
+      "updatedAt": "2026-12-27T00:26:39.436Z",
       "commentId": 8069202223,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-25T14:52:53Z",
