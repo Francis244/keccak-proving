@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact two-lane-value sector frontier of EthLib Keccak lambda: preserved iff constant pair or alternating pair (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.pi EthLib.Cryptography.Models.KeccakBits.rho EthLib.Cryptography.Models.KeccakBits.theta lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4697-46d24904285d-69a0f2178b26.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52043306930",
-      "updatedAt": "2026-12-27T03:04:29.467Z",
+      "updatedAt": "2026-12-27T03:04:37.059Z",
       "commentId": 8110240474,
       "githubAuthorId": 103346279,
       "prCreatedAt": "2026-12-27T02:52:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T03:04:37.059Z"
     },
     {
       "id": "pr-4394-f43b26895e07-605083ed344e",
