@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact AND-depth frontier of the CTR-mode Keccak keystream segment under secret full-state key: depth two, 1600+1600 pool",
       "targets": "EthLib.Cryptography.Models.KeccakBits.round EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.State lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4326-a25111020ae1-d19f6b889353.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52313712518",
-      "updatedAt": "2026-12-28T15:19:01.613Z",
+      "updatedAt": "2026-12-28T15:19:10.286Z",
       "commentId": 8153641607,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-25T11:56:46Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T15:19:10.286Z"
     },
     {
       "id": "pr-4875-e6e13858a86a-a5afde90f05c",
