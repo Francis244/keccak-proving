@@ -14,13 +14,15 @@
       "verification": "verified",
       "title": "Sharing Keccak-256 products across private templates in one circuit for arbitrary request sets",
       "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-4608-d3e312d31d3b-ba71839a7dc7"
+      ],
       "report": "reports/pr-4926-40faac794fd2-db866da8f381.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389522694",
-      "updatedAt": "2026-12-28T22:10:06.156Z",
+      "updatedAt": "2026-12-28T22:10:12.673Z",
       "commentId": 8162752075,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-28T20:05:07Z",
