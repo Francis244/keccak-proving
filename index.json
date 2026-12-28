@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact finite group orders of Keccak-f[1600] steps: theta has order 192, pi has order 24, and rho divides 64",
       "targets": "EthLib.Cryptography.Hash.Keccak.columnStep EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.theta EthLib.Cryptography.Hash.Keccak.rho EthLib.Cryptography.Hash.Keccak.pi",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4918-f6356fbc1043-36fe8773dbf8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52388503280",
-      "updatedAt": "2026-12-28T21:58:57.360Z",
+      "updatedAt": "2026-12-28T21:59:06.186Z",
       "commentId": 8161773116,
       "githubAuthorId": 145923363,
       "prCreatedAt": "2026-12-28T19:27:50Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T21:59:06.186Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
