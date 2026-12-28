@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Five shared boundary parities for the stable Keccak witness",
       "targets": "Function.Bijective SetLike.instMembership Function.Surjective EthLib.Cryptography.Hash.Keccak.bitIndex EthLib.Cryptography.Hash.Keccak.LANES EthLib.Cryptography.Hash.Keccak.Internal.rhoOffsets EthLib.Cryptography.Hash.Keccak.laneIndex",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4910-b25f776bf42f-9e806f6d3264.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52364164742",
-      "updatedAt": "2026-12-28T20:30:30.610Z",
+      "updatedAt": "2026-12-28T20:30:37.789Z",
       "commentId": 8160335811,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-28T18:30:34Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T20:30:37.789Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
