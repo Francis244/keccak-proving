@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact absorb-mask feedback frontier for two chained EthLib Keccak sponge permutation calls: enhanced target shifts by the mask (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State Equiv.Perm DFunLike.coe EquivLike.toFunLike Equiv.instEquivLike Equiv.instFintype lambda ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4875-e6e13858a86a-a5afde90f05c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52313712518",
-      "updatedAt": "2026-12-28T15:24:46.049Z",
+      "updatedAt": "2026-12-28T15:24:52.877Z",
       "commentId": 8152566885,
       "githubAuthorId": 345997853,
       "prCreatedAt": "2026-12-28T13:51:30Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T15:24:52.877Z"
     },
     {
       "id": "pr-4874-865c6838b8d8-24f93005c8ab",
