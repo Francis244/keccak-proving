@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Shift-equivariant symmetric binary-polynomial RMFE packing of a Keccak chi slice is impossible at any degree (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.LANES CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidAlgebra.instMul SubNegMonoid.toSub AddGroup.toSubNegMonoid AddGroupWithOne.toAddGroup Ring.toAddGroupWithOne CommRing.toRing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4853-f0e2b3bf2188-2d606f0d436c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52273608683",
-      "updatedAt": "2026-12-28T11:45:40.525Z",
+      "updatedAt": "2026-12-28T11:45:48.453Z",
       "commentId": 8146837469,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-28T10:10:19Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T11:45:48.453Z"
     },
     {
       "id": "pr-3632-9371853da46d-aa898fb753e7",
