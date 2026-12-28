@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "pr-4819-0e8543c5ba53-06889a4af7e7",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 4819,
+      "head": "0e8543c5ba5301122f0c9e5c61993e39a643adb5",
+      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "One Keccak-256 circuit for overlapping reads at different times in a private write history",
+      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "237",
+        "initial_points": "6007",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6244",
+        "problem": "keccak-proving",
+        "returned_points": "587",
+        "total_award_budgets": "437300",
+        "total_awarded": "432650",
+        "total_impact_points": "9227",
+        "total_initial_points": "423423",
+        "total_note_points": "10575",
+        "total_reserved_points": "4650",
+        "total_returned_points": "73768",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-4819-0e8543c5ba53-06889a4af7e7",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-3544-31c654d4aa5c-ae69639bd32c",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse is demonstrated in the proof body: route constructs the initial shared strip; hashSnapshot invokes the earlier complete digest construction on a constant-address virtual suffix, proves its routing cost is zero, and uses transfer to substitute nonlinear snapshot wires into the existing gate bank. These components supply both full-digest correctness and inherited cost bounds. Replacing them would require rebuilding substantial routing, hashing and composition arguments, rather than changing a citation or routine helper. The downstream contribution adds chronological updates and",
+            "reason_hash": "a97ac6f41d7f083962b48af270eaa00fbeb58a3f4efb557cc4565af8595fe733"
+          }
+        ],
+        "reason": "Award two bands for concrete mathematical reuse beyond routine infrastructure, not for citation, import, identity or discovery of inherited mathematics. The supplied record supports a direct earlier-to-later dependency without demonstrated circular attribution or duplicated allocation. The award transfers 62 points from the existing 95-point reserve; the remaining 33 return to the downstream contributor. The upfront 380-point payout and fixed 475-point total budget remain unchanged. No recursive attribution is made."
+      },
+      "dependencies": [
+        "pr-3544-31c654d4aa5c-ae69639bd32c"
+      ],
+      "report": "reports/pr-4819-0e8543c5ba53-06889a4af7e7.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52273608683",
+      "updatedAt": "2026-12-28T10:42:46.456Z",
+      "commentId": 8137903691,
+      "githubAuthorId": 32936676,
+      "prCreatedAt": "2026-12-28T03:27:00Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T03:55:22.296Z"
+    },
+    {
       "id": "pr-4846-9f98e27fbb88-16a2b6229f16",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -3583,74 +3651,6 @@
       "prCreatedAt": "2026-12-22T22:05:02Z",
       "needsResume": true,
       "decidedAt": "2026-12-23T08:15:28.478Z"
-    },
-    {
-      "id": "pr-4819-0e8543c5ba53-06889a4af7e7",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 4819,
-      "head": "0e8543c5ba5301122f0c9e5c61993e39a643adb5",
-      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "One Keccak-256 circuit for overlapping reads at different times in a private write history",
-      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "237",
-        "initial_points": "6007",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "6244",
-        "problem": "keccak-proving",
-        "returned_points": "587",
-        "total_award_budgets": "437300",
-        "total_awarded": "432650",
-        "total_impact_points": "9227",
-        "total_initial_points": "423423",
-        "total_note_points": "10575",
-        "total_reserved_points": "4650",
-        "total_returned_points": "73768",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-4819-0e8543c5ba53-06889a4af7e7",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-3544-31c654d4aa5c-ae69639bd32c",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse is demonstrated in the proof body: route constructs the initial shared strip; hashSnapshot invokes the earlier complete digest construction on a constant-address virtual suffix, proves its routing cost is zero, and uses transfer to substitute nonlinear snapshot wires into the existing gate bank. These components supply both full-digest correctness and inherited cost bounds. Replacing them would require rebuilding substantial routing, hashing and composition arguments, rather than changing a citation or routine helper. The downstream contribution adds chronological updates and",
-            "reason_hash": "a97ac6f41d7f083962b48af270eaa00fbeb58a3f4efb557cc4565af8595fe733"
-          }
-        ],
-        "reason": "Award two bands for concrete mathematical reuse beyond routine infrastructure, not for citation, import, identity or discovery of inherited mathematics. The supplied record supports a direct earlier-to-later dependency without demonstrated circular attribution or duplicated allocation. The award transfers 62 points from the existing 95-point reserve; the remaining 33 return to the downstream contributor. The upfront 380-point payout and fixed 475-point total budget remain unchanged. No recursive attribution is made."
-      },
-      "dependencies": [
-        "pr-3544-31c654d4aa5c-ae69639bd32c"
-      ],
-      "report": "reports/pr-4819-0e8543c5ba53-06889a4af7e7.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52213454775",
-      "updatedAt": "2026-12-28T03:57:23.953Z",
-      "commentId": 8137903691,
-      "githubAuthorId": 32936676,
-      "prCreatedAt": "2026-12-28T03:27:00Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-28T03:55:22.296Z"
     },
     {
       "id": "pr-4817-4e19ed910814-ad3384658dca",
