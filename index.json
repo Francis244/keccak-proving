@@ -21,13 +21,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-4819-0e8543c5ba53-06889a4af7e7",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-3544-31c654d4aa5c-ae69639bd32c",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse is demonstrated in the proof body: route constructs the initial shared strip; hashSnapshot invokes the earlier complete digest construction on a constant-address virtual suffix, proves its routing cost is zero, and uses transfer to substitute nonlinear snapshot wires into the existing gate bank. These components supply both full-digest correctness and inherited cost bounds. Replacing them would require rebuilding substantial routing, hashing and composition arguments, rather than changing a citation or routine helper. The downstream contribution adds chronological updates and",
+            "reason_hash": "a97ac6f41d7f083962b48af270eaa00fbeb58a3f4efb557cc4565af8595fe733"
+          }
+        ],
+        "reason": "Award two bands for concrete mathematical reuse beyond routine infrastructure, not for citation, import, identity or discovery of inherited mathematics. The supplied record supports a direct earlier-to-later dependency without demonstrated circular attribution or duplicated allocation. The award transfers 62 points from the existing 95-point reserve; the remaining 33 return to the downstream contributor. The upfront 380-point payout and fixed 475-point total budget remain unchanged. No recursive attribution is made."
+      },
       "dependencies": [
         "pr-3544-31c654d4aa5c-ae69639bd32c"
       ],
       "report": "reports/pr-4819-0e8543c5ba53-06889a4af7e7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52213454775",
-      "updatedAt": "2026-12-28T03:57:10.112Z",
+      "updatedAt": "2026-12-28T03:57:16.411Z",
       "commentId": 8137903691,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-28T03:27:00Z",
