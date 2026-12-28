@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact second-preimage fibre-profile frontier for EthLib Keccak-256: second-moment regularity and third-moment 3-collision dichotomies",
       "targets": "EthLib.Cryptography.Hash.Keccak.DIGEST_LEN_256 EthLib.Cryptography.Hash.Keccak.keccak256 lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4903-54571e305fd3-3f80b76ce421.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52333322074",
-      "updatedAt": "2026-12-28T19:49:25.741Z",
+      "updatedAt": "2026-12-28T19:49:37.904Z",
       "commentId": 8158770390,
       "githubAuthorId": 44511176,
       "prCreatedAt": "2026-12-28T17:36:24Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T19:49:37.904Z"
     },
     {
       "id": "pr-4902-da64234df977-49326e47a5da",
