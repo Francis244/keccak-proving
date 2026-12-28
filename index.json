@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Chi is not XOR-linear: no linear encoder absorbs the chi layer",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.chi EthLib.Cryptography.Hash.Keccak.State.a1 EthLib.Cryptography.Hash.Keccak.State.a2 EthLib.Cryptography.Hash.Keccak.State.a3",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4833-79d1093df1e3-1b2380f11751.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52237387134",
-      "updatedAt": "2026-12-28T06:36:33.258Z",
+      "updatedAt": "2026-12-28T06:36:41.945Z",
       "commentId": 8141166817,
       "githubAuthorId": 346231504,
       "prCreatedAt": "2026-12-28T06:10:42Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T06:36:41.945Z"
     },
     {
       "id": "pr-4832-aae0bf5f6131-afc7a0b06676",
