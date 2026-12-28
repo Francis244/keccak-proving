@@ -21,13 +21,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-4926-40faac794fd2-db866da8f381",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-4608-d3e312d31d3b-ba71839a7dc7",
+            "points": "62",
+            "reason_excerpt": "Verified proof-body use of Four.result inside Joint.single: the downstream cross-template construction reuses #4608's projection masks, job coordinates, projection algebra and early-layer wiring, retains its single-template bound as a special case, and benchmarks its savings (1,698,549 ANDs on the displayed batch) directly against eight #4608 schedules. This is substantive, independently verified mathematical reuse beyond routine infrastructure, though the demonstrated savings are modest and confined to one downstream result, so it falls short of band3. Two bands (62 points) are allocated; the",
+            "reason_hash": "cf1f9c40e15f2cde6655438b0881ac5783341e09235640b9e3b5d394d7992c0e"
+          }
+        ],
+        "reason": "Only one eligible dependency, pr-4608, shows genuine substantive mathematical reuse: its theorem Four.result is used in the proof body of Joint.single, its masks and projection algebra are reused throughout the cross-template construction, and the downstream claim explicitly retains and improves on the #4608 single-template bound. This merits band2 (well-supported substantive reuse beyond routine infrastructure), not band3, since the demonstrated impact is a single downstream extension with modest relative savings. Two of the three total bands are allocated (62 of 95 points); the unallocated r"
+      },
       "dependencies": [
         "pr-4608-d3e312d31d3b-ba71839a7dc7"
       ],
       "report": "reports/pr-4926-40faac794fd2-db866da8f381.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389522694",
-      "updatedAt": "2026-12-28T22:28:56.991Z",
+      "updatedAt": "2026-12-28T22:29:05.148Z",
       "commentId": 8162752075,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-28T20:05:07Z",
