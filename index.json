@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact Keccak GKR output contraction costs with a padded checkpoint prefix",
       "targets": "Semiring.toAddCommMonoid CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4834-8792bbdde00a-02f9dcfd8c09.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52237387134",
-      "updatedAt": "2026-12-28T06:48:18.799Z",
+      "updatedAt": "2026-12-28T06:48:26.139Z",
       "commentId": 8141425351,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-28T06:18:11Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T06:48:26.139Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
