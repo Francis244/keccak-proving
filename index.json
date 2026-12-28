@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "RLPx frame stream splits at every frame boundary: batch concatenation, reader fuel monotonicity and frame size bounds (formal)",
       "targets": "EthLib.Networking.Rlpx.FrameState EthLib.Networking.Rlpx.FrameError EthLib.Networking.Rlpx.Exports.writeFrames EthLib.Networking.Rlpx.Exports.readFrames lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4935-aedd21874653-5f9fb5083528.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389521277",
-      "updatedAt": "2026-12-28T23:17:30.934Z",
+      "updatedAt": "2026-12-28T23:17:38.624Z",
       "commentId": 8163988643,
       "githubAuthorId": 155161534,
       "prCreatedAt": "2026-12-28T20:45:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T23:17:38.624Z"
     },
     {
       "id": "pr-4927-97442786f21a-4a27d7ea544f",
