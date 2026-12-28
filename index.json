@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact AND-depth frontier of the Farfalle mask-rolling Keccak segment under secret full-state key: depth two, 1600+1600 pool",
       "targets": "EthLib.Cryptography.Models.KeccakBits.round EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.zcoord lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4848-253ca662618d-415f44c8bf1a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52304497813",
-      "updatedAt": "2026-12-28T13:50:50.988Z",
+      "updatedAt": "2026-12-28T13:50:59.147Z",
       "commentId": 8146180301,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-28T09:44:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T13:50:59.147Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
