@@ -14,18 +14,19 @@
       "verification": "verified",
       "title": "Exact AND-gate frontier of EthLib chi row on independent supports: affine first, one AND in iterates two-three, extinct by four (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a1 EthLib.Cryptography.Hash.Keccak.State.a3 EthLib.Cryptography.Hash.Keccak.State.a4 EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.chi",
-      "status": "provisional",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4394-f43b26895e07-605083ed344e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52247832322",
-      "updatedAt": "2026-12-28T10:13:22.801Z",
+      "updatedAt": "2026-12-28T10:13:29.991Z",
       "commentId": 8073800766,
       "mergeFailedAt": "2026-12-28T07:55:16.458Z",
       "githubAuthorId": 279906108,
       "prCreatedAt": "2026-12-25T18:46:10Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false
     },
     {
       "id": "pr-4848-253ca662618d-415f44c8bf1a",
