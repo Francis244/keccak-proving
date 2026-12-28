@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Feedforward collision query-invariance: exact defect frontier for one-call hash",
       "targets": "Function.Injective FinEnum.card Equiv.Perm EthLib.Cryptography.LazyPermutation.oneCallHash DFunLike.coe EquivLike.toFunLike Equiv.instEquivLike PFunctor.FreeM OracleSpec.toPFunctor OracleComp.instEvalDistSemantics",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4815-a0b6a853c292-d0703fffeb6a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52213454775",
-      "updatedAt": "2026-12-28T03:31:30.544Z",
+      "updatedAt": "2026-12-28T03:31:37.059Z",
       "commentId": 8137402395,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-28T02:59:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T03:31:37.059Z"
     },
     {
       "id": "pr-4817-4e19ed910814-ad3384658dca",
