@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact subfield-parity frontier for EthLib Keccak chi sumcheck: bad challenge iff 3 divides |K|-1, GF(2^129) perfect, GF(2^128) not (formal)",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidWithOne.toOne",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4808-53882fcd828c-c818e66b00ed.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52200027761",
-      "updatedAt": "2026-12-28T01:50:58.746Z",
+      "updatedAt": "2026-12-28T01:51:15.657Z",
       "commentId": 8135366408,
       "githubAuthorId": 280343310,
       "prCreatedAt": "2026-12-28T01:18:15Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T01:51:15.657Z"
     },
     {
       "id": "pr-4809-ca32fb63c71b-ff1044bc1ad4",
