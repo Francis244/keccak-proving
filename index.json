@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact EthLib keccakF.roundsFrom resume frontier: identity cliff, one-step law, split at any round (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.ROUNDS EthLib.Cryptography.Hash.Keccak.keccakF.roundsFrom EthLib.Cryptography.Hash.Keccak.round EthLib.Cryptography.Hash.Keccak.keccakF lambda dite Name range'",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4845-0a38d56bfd1d-c14316b90c47.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52247776816",
-      "updatedAt": "2026-12-28T09:51:56.966Z",
+      "updatedAt": "2026-12-28T09:52:05.176Z",
       "commentId": 8145732872,
       "githubAuthorId": 283515511,
       "prCreatedAt": "2026-12-28T09:26:49Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T09:52:05.176Z"
     },
     {
       "id": "pr-4323-7ac2327a9c02-1118d0d13653",
