@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Joint diagonal and adjacent AND RMFE needs width at least 3k-3: one multiplication, arbitrary encoders, linear decoder (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.LANES EthLib.Cryptography.Hash.Keccak.W MulZeroClass.toZero Semifield.toCommSemiring Field.toSemifield CommSemiring.toSemiring Field.toDivisionRing Ring.toAddCommGroup DivisionRing.toRing Algebra.toModule",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4831-a96e9e3ddc11-da375c10364c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52237387134",
-      "updatedAt": "2026-12-28T06:30:53.229Z",
+      "updatedAt": "2026-12-28T06:31:00.321Z",
       "commentId": 8140897496,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-28T05:58:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T06:31:00.321Z"
     },
     {
       "id": "pr-4833-79d1093df1e3-1b2380f11751",
