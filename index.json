@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Engine payload ID binds the build: equal IDs agree on head, timestamp, RANDAO mix and fee recipient or exhibit an 8-byte Keccak-256 prefix collision (formal)",
       "targets": "EthLib.Base.Fork EthLib.Base.Hash32 EthLib.Engine.PayloadAttributes EthLib.Engine.PayloadId EthLib.Engine.payloadId EthLib.Engine.PayloadAttributes.timestamp EthLib.Base.Bytes32 EthLib.Engine.PayloadAttributes.prevRandao EthLib.Base.Address",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4909-4779e7a24995-8cd457be5f24.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52333322074",
-      "updatedAt": "2026-12-28T20:23:42.492Z",
+      "updatedAt": "2026-12-28T20:23:49.733Z",
       "commentId": 8159988958,
       "githubAuthorId": 155161534,
       "prCreatedAt": "2026-12-28T18:21:00Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T20:23:49.733Z"
     },
     {
       "id": "pr-4908-f181bfc80231-9a984c7aa233",
