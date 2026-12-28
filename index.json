@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Simulator coins are load-bearing: coin-free EthLib indifferentiability distinguisher accepts 1 vs 1/3",
       "targets": "EthLib.Cryptography.LazyPermutation.PermSpec OracleSpec.ofFn EthLib.Cryptography.Indifferentiability.AsksOnce OracleSpec.Domain OracleSpec.instHAddSum OracleSpec.Range OracleComp.liftComp EthLib.Cryptography.Indifferentiability.RomSpec",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4912-71e1f045d6e9-7ffc45d13c95.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52364164742",
-      "updatedAt": "2026-12-28T20:52:15.727Z",
+      "updatedAt": "2026-12-28T20:52:22.854Z",
       "commentId": 8161608374,
       "githubAuthorId": 346231504,
       "prCreatedAt": "2026-12-28T18:55:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T20:52:22.854Z"
     },
     {
       "id": "pr-4911-3832087cf4a8-1ff659b368ed",
