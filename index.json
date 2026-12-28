@@ -14,13 +14,15 @@
       "verification": "verified",
       "title": "One Keccak-256 circuit for overlapping reads at different times in a private write history",
       "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-3544-31c654d4aa5c-ae69639bd32c"
+      ],
       "report": "reports/pr-4819-0e8543c5ba53-06889a4af7e7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52213454775",
-      "updatedAt": "2026-12-28T03:47:26.811Z",
+      "updatedAt": "2026-12-28T03:47:33.490Z",
       "commentId": 8137903691,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-28T03:27:00Z",
