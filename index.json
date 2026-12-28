@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Column-parity-factored 24-round EthLib Keccak-f[1600] GKR: all-field adaptive soundness (>128-bit) and sharp degree 11-to-5 separation",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.permutation EthLib.Cryptography.Models.KeccakBits.theta EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.zcoord",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4829-cc2081a1b368-a0d19854ebe7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52224924456",
-      "updatedAt": "2026-12-28T05:56:36.899Z",
+      "updatedAt": "2026-12-28T05:56:43.377Z",
       "commentId": 8140493616,
       "githubAuthorId": 39459650,
       "prCreatedAt": "2026-12-28T05:38:33Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T05:56:43.377Z"
     },
     {
       "id": "pr-4828-9c08f92b1594-b7a5969a8f17",
