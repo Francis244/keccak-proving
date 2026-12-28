@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EIP-7928 block access list Keccak-256 hash binds the whole list: equal hashes give equal lists or an exhibited collision (formal)",
       "targets": "EthLib.Execution.Blocks.BlockAccessList EthLib.Base.Hash32 EthLib.Serialization.Rlp.RlpError EthLib.Execution.Blocks.BlockAccessList.hash EthLib.Serialization.Rlp.Codec.encode EthLib.Serialization.Rlp.instCodecList",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4896-d088060c4376-99472c1b95d2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52318734972",
-      "updatedAt": "2026-12-28T18:12:48.754Z",
+      "updatedAt": "2026-12-28T18:12:57.910Z",
       "commentId": 8157424880,
       "githubAuthorId": 155161534,
       "prCreatedAt": "2026-12-28T16:45:46Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T18:12:57.910Z"
     },
     {
       "id": "pr-4895-2335daa97b5c-8f8812ea9f17",
