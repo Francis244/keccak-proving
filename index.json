@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Boolean restriction is load-bearing for square-sum checks: unrestricted forgery at Keccak width 1600",
       "targets": "AddMonoidWithOne.toNatCast AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4860-0fdc9cb15a25-7c6f15b00d74.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52304497813",
-      "updatedAt": "2026-12-28T14:12:41.607Z",
+      "updatedAt": "2026-12-28T14:12:48.475Z",
       "commentId": 8150168588,
       "githubAuthorId": 346231504,
       "prCreatedAt": "2026-12-28T11:07:49Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T14:12:48.475Z"
     },
     {
       "id": "pr-4867-54ccdbc071c3-a8f141118bdf",
