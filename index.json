@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Partial-bijection preservation, non-shadowing tag immutability, and directional tag-count bounds for TaggedLazyPermutation",
       "targets": "EthLib.Cryptography.LazyPermutation.PermComp EthLib.Cryptography.LazyPermutation.TaggedCache EthLib.Cryptography.LazyPermutation.TaggedCache.untag OracleComp.IsQueryBoundP OracleSpec.instHAddSum EthLib.Cryptography.LazyPermutation.PermSpec",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4901-2d42999047e3-e0d30f06ce99.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52333322074",
-      "updatedAt": "2026-12-28T19:23:55.390Z",
+      "updatedAt": "2026-12-28T19:24:02.894Z",
       "commentId": 8158583820,
       "githubAuthorId": 241789846,
       "prCreatedAt": "2026-12-28T17:29:34Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T19:24:02.894Z"
     },
     {
       "id": "pr-4900-c8e9407ed5d6-620bf601b53b",
