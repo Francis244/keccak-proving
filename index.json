@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Duplex lane bound is necessary: overwriting lane 16 forges Keccak-256 of the empty message",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.State.a16 EthLib.Cryptography.Hash.Keccak.State.get EthLib.Cryptography.Hash.Keccak.IsDuplexCall256",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4837-04384530f1db-f5778edf5108.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52247776816",
-      "updatedAt": "2026-12-28T08:21:34.528Z",
+      "updatedAt": "2026-12-28T08:21:41.151Z",
       "commentId": 8143344903,
       "githubAuthorId": 346231504,
       "prCreatedAt": "2026-12-28T07:23:06Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T08:21:41.151Z"
     },
     {
       "id": "pr-3505-99d413517e81-fb89dea31276",
