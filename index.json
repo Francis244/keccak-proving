@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "PMAC offset-doubling Keccak segment: exact AND-depth two, 1600+1600 pool under secret full-state key",
       "targets": "EthLib.Cryptography.Models.KeccakBits.round EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.zcoord lambda ite thm NeZero",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4856-3cb898923450-fe2e1a0fb0fb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52273608683",
-      "updatedAt": "2026-12-28T12:18:46.982Z",
+      "updatedAt": "2026-12-28T12:18:53.095Z",
       "commentId": 8147475260,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-28T10:36:53Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-28T12:18:53.095Z"
     },
     {
       "id": "pr-3664-d202a1025349-8aba9e40d859",
