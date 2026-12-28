@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Zero-leakage AND RMFE width 2k-1+t is sharp at k=2 for every t: explicit Galois-field construction (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.LANES EthLib.Cryptography.Hash.Keccak.W Semifield.toCommSemiring Field.toSemifield CommSemiring.toSemiring Field.toDivisionRing Ring.toAddCommGroup DivisionRing.toRing Algebra.toModule Module.finrank",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4885-325bb15306c5-fa0d9be8b12a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52318734972",
-      "updatedAt": "2026-12-28T17:13:04.708Z",
+      "updatedAt": "2026-12-28T17:13:12.319Z",
       "commentId": 8155225060,
       "githubAuthorId": 208847254,
       "prCreatedAt": "2026-12-28T15:28:23Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T17:13:12.319Z"
     },
     {
       "id": "pr-4887-420b8d5f7951-e372a7f51152",
