@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak chi AND weight-only decoder frontier: unlabeled packed word iff 2^k <= m + 1",
       "targets": "NPow.toPow Monoid.toNPow AddMonoidWithOne.toNatCast AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.chi",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4938-de601b6fe55d-03ca6d9b38cc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389521277",
-      "updatedAt": "2026-12-28T23:20:31.922Z",
+      "updatedAt": "2026-12-28T23:20:38.184Z",
       "commentId": 8164602787,
       "githubAuthorId": 283084180,
       "prCreatedAt": "2026-12-28T21:10:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T23:20:38.184Z"
     },
     {
       "id": "pr-4935-aedd21874653-5f9fb5083528",
