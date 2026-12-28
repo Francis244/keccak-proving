@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "One-query fixed-point extraction: exact optimum 2/N and trap caps",
       "targets": "FinEnum.card PFunctor.FreeM OracleSpec.toPFunctor OracleComp.instEvalDistSemantics OracleSpec.UniformAnswerMeasure.toAnswerMeasure OracleSpec.UniformAnswerMeasure.unifSpec PFunctor.FreeM.instBind Equiv.Perm PFunctor.FreeM.instMonad",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4832-aae0bf5f6131-afc7a0b06676.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52237387134",
-      "updatedAt": "2026-12-28T06:34:29.141Z",
+      "updatedAt": "2026-12-28T06:34:36.210Z",
       "commentId": 8141139132,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-28T06:07:34Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T06:34:36.210Z"
     },
     {
       "id": "pr-4831-a96e9e3ddc11-da375c10364c",
