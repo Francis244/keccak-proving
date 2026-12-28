@@ -15,7 +15,7 @@
       "title": "One Keccak-256 circuit for overlapping reads at different times in a private write history",
       "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "237",
         "initial_points": "6007",
@@ -36,15 +36,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-4819-0e8543c5ba53-06889a4af7e7",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-4819-0e8543c5ba53-06889a4af7e7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52273608683",
-      "updatedAt": "2026-12-28T10:44:24.180Z",
+      "updatedAt": "2026-12-28T10:44:31.824Z",
       "commentId": 8137903691,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-28T03:27:00Z",
