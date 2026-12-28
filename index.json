@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact differential and linear branch-number dichotomy (4 vs 10) and adjointness of EthLib Keccak theta",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.State.a1 EthLib.Cryptography.Hash.Keccak.State.a2 EthLib.Cryptography.Hash.Keccak.State.a3",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4862-ef4b6df0d194-f2b7b05bf09e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52313712518",
-      "updatedAt": "2026-12-28T14:55:38.519Z",
+      "updatedAt": "2026-12-28T14:55:43.927Z",
       "commentId": 8149130722,
       "githubAuthorId": 44511176,
       "prCreatedAt": "2026-12-28T11:44:04Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T14:55:43.927Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
