@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "WOTS+ address-bitmask Keccak chain step: exact AND-depth two, 1600+1600 pool under secret full-state chain element",
       "targets": "EthLib.Cryptography.Models.KeccakBits.round EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.State lambda",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4849-705d68909bc0-eb09bf531158.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52273608683",
-      "updatedAt": "2026-12-28T11:23:12.381Z",
+      "updatedAt": "2026-12-28T11:23:17.454Z",
       "commentId": 8146226685,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-28T09:46:33Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-28T11:23:17.454Z"
     },
     {
       "id": "pr-3617-9d415fd09fc4-1f89dd7c383b",
