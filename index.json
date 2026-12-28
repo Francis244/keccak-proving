@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Private-depth decoder AND frontier: 2^m-m-1 gates and clog depth exact at every width",
       "targets": "NPow.toPow Monoid.toNPow SetLike.instMembership Pi.instMul Distrib.toMul CommSemiring.toSemiring CommRing.toCommSemiring Max.max SetLike.coe AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne CommRing.toRing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4868-f811f65318f6-af4fd733443c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52313435279",
-      "updatedAt": "2026-12-28T14:46:24.484Z",
+      "updatedAt": "2026-12-28T14:46:36.017Z",
       "commentId": 8149875046,
       "githubAuthorId": 246672500,
       "prCreatedAt": "2026-12-28T12:12:46Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T14:46:36.017Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
