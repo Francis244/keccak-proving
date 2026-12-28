@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exclusive slot ownership is necessary for GKR opening accumulation: partition iff totals preserved",
       "targets": "SetLike.instMembership EthLib.Cryptography.Models.KeccakBits.State lambda ExistsUnique ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4859-f96cd12a5c2a-3ffdf2d5d810.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52273608683",
-      "updatedAt": "2026-12-28T13:03:28.195Z",
+      "updatedAt": "2026-12-28T13:03:36.001Z",
       "commentId": 8149527483,
       "githubAuthorId": 346231504,
       "prCreatedAt": "2026-12-28T11:07:44Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T13:03:36.001Z"
     },
     {
       "id": "pr-3756-6f3bc4c37907-778162d7eead",
