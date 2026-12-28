@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Three-party threshold preimage: exact no-communication collapse frontier",
       "targets": "FinEnum.card Function.Injective ENNReal.instLE PFunctor.FreeM OracleSpec.toPFunctor OracleComp.instEvalDistSemantics OracleSpec.UniformAnswerMeasure.toAnswerMeasure OracleSpec.UniformAnswerMeasure.unifSpec PFunctor.FreeM.instMonad",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4869-7ba2e7cf18c5-0babc1488934.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52313712518",
-      "updatedAt": "2026-12-28T14:57:41.015Z",
+      "updatedAt": "2026-12-28T14:57:48.744Z",
       "commentId": 8150569536,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-28T12:39:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T14:57:48.744Z"
     },
     {
       "id": "pr-4862-ef4b6df0d194-f2b7b05bf09e",
