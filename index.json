@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pr-4926-40faac794fd2-db866da8f381",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 4926,
+      "head": "40faac794fd223fd5d84e7b674358f8a6a86977d",
+      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Sharing Keccak-256 products across private templates in one circuit for arbitrary request sets",
+      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-4608-d3e312d31d3b-ba71839a7dc7"
+      ],
+      "report": "reports/pr-4926-40faac794fd2-db866da8f381.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389522694",
+      "updatedAt": "2026-12-28T22:13:35.609Z",
+      "commentId": 8162752075,
+      "githubAuthorId": 32936676,
+      "prCreatedAt": "2026-12-28T20:05:07Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-4921-eb22d052d381-cd1811228291",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -24,34 +52,6 @@
       "commentId": 8162075661,
       "githubAuthorId": 94739453,
       "prCreatedAt": "2026-12-28T19:39:30Z",
-      "needsResume": true
-    },
-    {
-      "id": "pr-4926-40faac794fd2-db866da8f381",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 4926,
-      "head": "40faac794fd223fd5d84e7b674358f8a6a86977d",
-      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Sharing Keccak-256 products across private templates in one circuit for arbitrary request sets",
-      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-4608-d3e312d31d3b-ba71839a7dc7"
-      ],
-      "report": "reports/pr-4926-40faac794fd2-db866da8f381.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389522694",
-      "updatedAt": "2026-12-28T22:13:27.352Z",
-      "commentId": 8162752075,
-      "githubAuthorId": 32936676,
-      "prCreatedAt": "2026-12-28T20:05:07Z",
       "needsResume": true
     },
     {
