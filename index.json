@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "One-query iterated-hash preimage: exact trap-answer optimum frontier",
       "targets": "FinEnum.card PFunctor.FreeM OracleSpec.toPFunctor OracleComp.instEvalDistSemantics OracleSpec.UniformAnswerMeasure.toAnswerMeasure OracleSpec.UniformAnswerMeasure.unifSpec PFunctor.FreeM.instBind Equiv.Perm PFunctor.FreeM.instMonad",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4854-bc644ff9f2e3-d30856a63d07.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52273608683",
-      "updatedAt": "2026-12-28T12:04:14.844Z",
+      "updatedAt": "2026-12-28T12:04:23.196Z",
       "commentId": 8147256690,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-28T10:25:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T12:04:23.196Z"
     },
     {
       "id": "pr-2586-ce29ecc0f87d-a13f1b1aaf81",
