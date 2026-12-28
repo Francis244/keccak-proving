@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact AND-depth frontier of the Miyaguchi-Preneel Keccak compression segment under secret message block: depth two, 1600+1600 pool",
       "targets": "EthLib.Cryptography.Models.KeccakBits.round EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.State lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4323-7ac2327a9c02-1118d0d13653.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52247776816",
-      "updatedAt": "2026-12-28T10:01:01.654Z",
+      "updatedAt": "2026-12-28T10:01:11.140Z",
       "commentId": 8145960727,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-25T11:50:29Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T10:01:11.140Z"
     },
     {
       "id": "pr-3602-69b245779dc4-c890464d23d7",
