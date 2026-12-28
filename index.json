@@ -14,19 +14,25 @@
       "verification": "verified",
       "title": "Exact Annex C Boolean-pack separation counts, EthLib Keccak-f[1600] 100-packet witness dichotomy, and GF(2^192) Artin-Schreier layer_point soundness",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing Semifield.toCommSemiring Field.toSemifield CommSemiring.toSemiring Function.Injective Semiring.toAddCommMonoid",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "960",
+      "awardBudget": "1200",
+      "initialPaid": "960",
+      "impactReserve": "240",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-288-b26c6d63a8da-d4cb2582d849"
       ],
       "report": "reports/pr-4894-f15ff4a06c14-12c07d1eb916.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52318734972",
-      "updatedAt": "2026-12-28T17:52:13.840Z",
+      "updatedAt": "2026-12-28T17:52:20.861Z",
       "commentId": 8156895833,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-28T16:28:43Z",
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-28T17:52:20.861Z"
     },
     {
       "id": "pr-4892-b2b3c3064071-a1585e048e16",
