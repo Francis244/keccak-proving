@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Taft algebra RMFE capacity is exactly one Keccak chi AND channel: scalar-line squaring obstruction (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.lane EthLib.Cryptography.Hash.Keccak.chi lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4807-d5283e46acc7-47a8480c3d3d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52200027761",
-      "updatedAt": "2026-12-28T01:34:01.843Z",
+      "updatedAt": "2026-12-28T01:34:11.365Z",
       "commentId": 8134994051,
       "githubAuthorId": 354909917,
       "prCreatedAt": "2026-12-28T00:59:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T01:34:11.365Z"
     },
     {
       "id": "pr-4806-f2209beecb97-9e3acfe4d5c6",
