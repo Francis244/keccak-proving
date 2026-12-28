@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact scalar-gauge classification of Keccak chi AND RMFE encoder factorization (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.LANES EthLib.Cryptography.Hash.Keccak.W Semifield.toCommSemiring Field.toSemifield CommSemiring.toSemiring Distrib.toAdd Pi.instAdd Distrib.toMul MulZeroClass.toZero Inv.inv InvOneClass.toInv",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4823-835acd309b33-0d416ee29d22.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52224924456",
-      "updatedAt": "2026-12-28T05:24:43.715Z",
+      "updatedAt": "2026-12-28T05:24:50.506Z",
       "commentId": 8139143519,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-28T04:30:02Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T05:24:50.506Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
