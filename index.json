@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "24-round EthLib Keccak-f[1600] modular round-circuit equivalence and 38,400 AND-gate upper bound",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.keccakF EthLib.Cryptography.Hash.Keccak.ROUNDS EthLib.Cryptography.Hash.Keccak.theta EthLib.Cryptography.Hash.Keccak.rho EthLib.Cryptography.Hash.Keccak.pi",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4828-9c08f92b1594-b7a5969a8f17.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52224924456",
-      "updatedAt": "2026-12-28T05:52:51.178Z",
+      "updatedAt": "2026-12-28T05:53:03.201Z",
       "commentId": 8140375853,
       "githubAuthorId": 180000264,
       "prCreatedAt": "2026-12-28T05:32:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T05:53:03.201Z"
     },
     {
       "id": "pr-4829-cc2081a1b368-a0d19854ebe7",
