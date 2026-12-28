@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Reuse committed-output products in the stable Keccak GKR slot sumcheck",
       "targets": "Semiring.toAddCommMonoid CommSemiring.toSemiring CommRing.toCommSemiring NegZeroClass.toNeg SubNegZeroMonoid.toNegZeroClass SubtractionMonoid.toSubNegZeroMonoid SubtractionCommMonoid.toSubtractionMonoid AddCommGroup.toDivisionAddCommMonoid",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4919-66b6cfa84958-c5c52a518c95.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389522694",
-      "updatedAt": "2026-12-28T22:02:20.889Z",
+      "updatedAt": "2026-12-28T22:02:28.494Z",
       "commentId": 8163055073,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-28T19:30:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T22:02:28.494Z"
     },
     {
       "id": "pr-4918-f6356fbc1043-36fe8773dbf8",
