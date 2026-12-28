@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "One width-39 packed Keccak chi product needs at least 77 bilinear multiplications (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.LANES AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4929-7adc62977533-8c086af65a60.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389522694",
-      "updatedAt": "2026-12-28T22:24:24.728Z",
+      "updatedAt": "2026-12-28T22:24:30.969Z",
       "commentId": 8163190628,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-28T20:20:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T22:24:30.969Z"
     },
     {
       "id": "pr-4926-40faac794fd2-db866da8f381",
