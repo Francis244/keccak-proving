@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Byzantine quorum frontier for threshold Keccak committees: quorum system exists iff n > 3f",
       "targets": "SetLike.instMembership Min.min EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a20 EthLib.Cryptography.Hash.Keccak.chi EthLib.Cryptography.Hash.Keccak.State.a21 EthLib.Cryptography.Hash.Keccak.State.a22 lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4897-2b274ad8e5c9-090efe25e15e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52318734972",
-      "updatedAt": "2026-12-28T18:32:33.624Z",
+      "updatedAt": "2026-12-28T18:32:41.981Z",
       "commentId": 8157543538,
       "githubAuthorId": 280403791,
       "prCreatedAt": "2026-12-28T16:47:46Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T18:32:41.981Z"
     },
     {
       "id": "pr-4898-b72b7fe102e3-bede0f9330b5",
