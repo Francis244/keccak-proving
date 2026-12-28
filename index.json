@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact EthLib Keccak-p rounds frontier: keccakP 24 is keccakF, any round run splits, keccakF is prefix then keccakP (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.keccakP EthLib.Cryptography.Hash.Keccak.ROUNDS EthLib.Cryptography.Hash.Keccak.keccakF EthLib.Cryptography.Hash.Keccak.rounds",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4809-ca32fb63c71b-ff1044bc1ad4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52200027761",
-      "updatedAt": "2026-12-28T01:55:58.001Z",
+      "updatedAt": "2026-12-28T01:56:04.226Z",
       "commentId": 8135637703,
       "githubAuthorId": 280397816,
       "prCreatedAt": "2026-12-28T01:32:09Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T01:56:04.226Z"
     },
     {
       "id": "pr-4808-53882fcd828c-c818e66b00ed",
