@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib VRF five-role Keccak-256 separation: one-block inputs, cross-role equality exhibits a distinct-input collision (formal)",
       "targets": "EthLib.Cryptography.Vrf.Seed EthLib.Cryptography.Vrf.Digest EthLib.Cryptography.Vrf.secretInput EthLib.Cryptography.Hash.Keccak.blockCount EthLib.Cryptography.Hash.Keccak.RATE_256 EthLib.Cryptography.Vrf.leafInput",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4878-99d893e96738-010878b05d57.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52313712518",
-      "updatedAt": "2026-12-28T15:47:00.674Z",
+      "updatedAt": "2026-12-28T15:47:08.686Z",
       "commentId": 8153718298,
       "githubAuthorId": 155161534,
       "prCreatedAt": "2026-12-28T14:35:15Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T15:47:08.686Z"
     },
     {
       "id": "pr-4877-25a6b9fbccd1-4fdc277be2ea",
