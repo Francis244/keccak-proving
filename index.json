@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Binary-polynomial RMFE relinearization is unique and reads at least 25 product coefficients (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.LANES Function.Injective SetLike.instMembership lambda ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4905-bfb32383ca2d-ecb5ea2c213f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52333322074",
-      "updatedAt": "2026-12-28T19:52:14.789Z",
+      "updatedAt": "2026-12-28T19:52:24.440Z",
       "commentId": 8159067259,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-28T17:46:41Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T19:52:24.440Z"
     },
     {
       "id": "pr-4903-54571e305fd3-3f80b76ce421",
