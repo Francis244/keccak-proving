@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact 11-regular fan-out, Char-2 parity shift, and sparse degree-2 ANF for Keccak-f[1600]",
       "targets": "SetLike.instMembership EthLib.Cryptography.Hash.Keccak.lambdaSupport AddCommMonoidWithOne.toAddMonoidWithOne NonAssocSemiring.toAddCommMonoidWithOne Semiring.toNonAssocSemiring EthLib.Cryptography.Hash.Keccak.State Semiring.toAddCommMonoid",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4916-0e1ef98c216c-6071b38399e8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52388503280",
-      "updatedAt": "2026-12-28T21:32:28.480Z",
+      "updatedAt": "2026-12-28T21:32:35.764Z",
       "commentId": 8161350225,
       "githubAuthorId": 224195340,
       "prCreatedAt": "2026-12-28T19:11:43Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T21:32:35.764Z"
     },
     {
       "id": "pr-4734-2bbc391ef530-6b099396bcbb",
