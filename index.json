@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak chi width dichotomy: chi is injective exactly at odd widths, alternating collision at every even width (formal)",
       "targets": "Distrib.toAdd CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Distrib.toMul AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing Pi.instZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5024-e8e21146af42-e2bc13e7bf1f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52488321277",
-      "updatedAt": "2026-12-29T13:32:00.446Z",
+      "updatedAt": "2026-12-29T13:32:08.205Z",
       "commentId": 8183660837,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-29T11:12:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T13:32:08.205Z"
     },
     {
       "id": "pr-5011-47b5a0653f4a-622c1598f9c0",
