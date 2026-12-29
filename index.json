@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact total degree k, monomial sparsity 2^k-1, and Keccak theta interpolation for the k-variable XOR MLE",
       "targets": "AddMonoidWithOne.toNatCast AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield MvPolynomial.degreeOf",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5042-4853b79ddbf7-9b516954b0ee.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52515927069",
-      "updatedAt": "2026-12-29T16:17:29.108Z",
+      "updatedAt": "2026-12-29T16:17:37.815Z",
       "commentId": 8188837755,
       "githubAuthorId": 241789846,
       "prCreatedAt": "2026-12-29T14:30:35Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T16:17:37.815Z"
     },
     {
       "id": "pr-5044-0eac55b63fc9-4882569467b7",
