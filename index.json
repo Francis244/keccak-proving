@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "One RMFE product cannot fuse two Keccak chi layers or decode inverse chi at any width, Bool-row form (formal)",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Distrib.toAdd AddMonoidAlgebra.semiring AddMonoidAlgebra.instMul EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.lane",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4984-db8613aa8a3a-0f3b37162bb2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52428796461",
-      "updatedAt": "2026-12-29T07:20:54.407Z",
+      "updatedAt": "2026-12-29T07:21:06.007Z",
       "commentId": 8176892458,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-29T06:28:12Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T07:21:06.007Z"
     },
     {
       "id": "pr-4985-4f7c04ec1ebb-747930d34b1b",
