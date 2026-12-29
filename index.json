@@ -1,6 +1,57 @@
 {
   "entries": [
     {
+      "id": "pr-5078-d77c55252fe4-6480b84e13d5",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 5078,
+      "head": "d77c55252fe42a128e7b6de40f5010048f5287d5",
+      "wallet": "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Uniform PolyRMFE width equivalence for accumulated χ products across 30–64 channels, including five products at 32",
+      "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero Pi.instAdd Distrib.toAdd",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-5078-d77c55252fe4-6480b84e13d5",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-34-d5012d393e53-f3a8c1925953",
+            "points": "62",
+            "reason_excerpt": "The downstream proof invokes LinkedRange.result to obtain the shared linear encoder e at width 2k−12 for 30≤k≤64, then uses it both as the witness for the wide case (d≥2k−12) of the width-set equivalence and as the source of the additive decoder for the batch→pack direction. This is substantive mathematical reuse: the construction is not merely cited or imported but is structurally integrated into the new crossed-slice theorem to lift the equivalence from the narrow widths handled by the new argument to the full uniform interval. The use is non-trivial and not replaceable by a generic known-in",
+            "reason_hash": "e8c0ced0c3bb9d60d2cde14e5cc53a0d3e57f8674ab065a24b502878e3c5870a"
+          }
+        ],
+        "reason": "Only one eligible dependency (pr-34-d5012d393e53-f3a8c1925953) is listed, and its LinkedRange.result is concretely used in the proof body of pr-5078 to establish the wide-width branch of the crossed-slice width equivalence. The use goes beyond routine infrastructure: it supplies the exact encoder degree bound and additive decoder that close the case split, enabling the stated uniform equivalence across 30≤k≤64. No other eligible IDs exist; the remaining reserve is not spent. No challenge was raised."
+      },
+      "dependencies": [
+        "pr-34-d5012d393e53-f3a8c1925953"
+      ],
+      "report": "reports/pr-5078-d77c55252fe4-6480b84e13d5.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52614536134",
+      "updatedAt": "2026-12-29T21:32:36.690Z",
+      "commentId": 8198313167,
+      "githubAuthorId": 98682539,
+      "prCreatedAt": "2026-12-29T20:05:18Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T21:25:14.201Z"
+    },
+    {
       "id": "pr-5079-1971d71e324e-76c8d13c11f3",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -25,40 +76,6 @@
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-29T20:06:56Z",
       "needsResume": true
-    },
-    {
-      "id": "pr-5078-d77c55252fe4-6480b84e13d5",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 5078,
-      "head": "d77c55252fe42a128e7b6de40f5010048f5287d5",
-      "wallet": "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Uniform PolyRMFE width equivalence for accumulated χ products across 30–64 channels, including five products at 32",
-      "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero Pi.instAdd Distrib.toAdd",
-      "status": "credited",
-      "points": "380",
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": null,
-      "dependencies": [
-        "pr-34-d5012d393e53-f3a8c1925953"
-      ],
-      "report": "reports/pr-5078-d77c55252fe4-6480b84e13d5.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52614536134",
-      "updatedAt": "2026-12-29T21:32:26.971Z",
-      "commentId": 8198313167,
-      "githubAuthorId": 98682539,
-      "prCreatedAt": "2026-12-29T20:05:18Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-29T21:25:14.201Z"
     },
     {
       "id": "pr-5077-8fe54d5262cf-464219bf8995",
