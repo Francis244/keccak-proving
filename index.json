@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pr-4941-8e0d9cc87b4b-3a370e262bc4",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 4941,
+      "head": "8e0d9cc87b4be5bf27ab9e6de444ff3d7ad113d7",
+      "wallet": "0xabfc1b8bd5dd1a9c3383cf60c9388f35558b9bad",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Eight accumulated products certify linear decoding of 64-channel Keccak χ packing",
+      "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Pi.instAdd Distrib.toAdd AddMonoidAlgebra.semiring Preorder.toLT WithBot.instPreorder Polynomial.degree WithBot.instNatCast AddMonoidWithOne.toOne",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-4858-85ff8d58f0ac-ab3339262bc7"
+      ],
+      "report": "reports/pr-4941-8e0d9cc87b4b-3a370e262bc4.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389521277",
+      "updatedAt": "2026-12-29T00:17:42.606Z",
+      "commentId": 8165894610,
+      "githubAuthorId": 57105473,
+      "prCreatedAt": "2026-12-28T22:05:56Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-4934-d5bff8549391-ab5214118109",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -24,34 +52,6 @@
       "commentId": 8163411666,
       "githubAuthorId": 94739453,
       "prCreatedAt": "2026-12-28T20:31:05Z",
-      "needsResume": true
-    },
-    {
-      "id": "pr-4941-8e0d9cc87b4b-3a370e262bc4",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 4941,
-      "head": "8e0d9cc87b4be5bf27ab9e6de444ff3d7ad113d7",
-      "wallet": "0xabfc1b8bd5dd1a9c3383cf60c9388f35558b9bad",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Eight accumulated products certify linear decoding of 64-channel Keccak χ packing",
-      "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Pi.instAdd Distrib.toAdd AddMonoidAlgebra.semiring Preorder.toLT WithBot.instPreorder Polynomial.degree WithBot.instNatCast AddMonoidWithOne.toOne",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-4858-85ff8d58f0ac-ab3339262bc7"
-      ],
-      "report": "reports/pr-4941-8e0d9cc87b4b-3a370e262bc4.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389521277",
-      "updatedAt": "2026-12-29T00:17:36.985Z",
-      "commentId": 8165894610,
-      "githubAuthorId": 57105473,
-      "prCreatedAt": "2026-12-28T22:05:56Z",
       "needsResume": true
     },
     {
