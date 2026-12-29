@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Nonlinear asymmetric binary-polynomial RMFE for third-round Keccak chi AND needs width sum at least 2k (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.W CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Preorder.toLT WithBot.instPreorder Polynomial.degree WithBot.instNatCast Distrib.toAdd AddMonoidAlgebra.semiring HSMul.hSMul Algebra.toSMul",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5000-6ad71bc49792-e8a987824c30.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52442582110",
-      "updatedAt": "2026-12-29T10:44:26.817Z",
+      "updatedAt": "2026-12-29T10:44:35.697Z",
       "commentId": 8180092800,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-29T08:47:17Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T10:44:35.697Z"
     },
     {
       "id": "pr-5003-d275b12493f4-439bce0672e8",
