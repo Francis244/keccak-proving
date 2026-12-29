@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact in-place and non-overwriting register pebbling space frontier for Keccak chi (n+2 vs n+3; 27 vs 28 lanes)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State SetLike.instMembership EthLib.Cryptography.Hash.Keccak.State.get EthLib.Cryptography.Hash.Keccak.chi EthLib.Cryptography.Hash.Keccak.LANES Lattice.toSemilatticeSup DistribLattice.toLattice Max.max",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4996-599d83f342e1-7cb49878640a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52428796461",
-      "updatedAt": "2026-12-29T09:29:29.820Z",
+      "updatedAt": "2026-12-29T09:29:37.869Z",
       "commentId": 8179564157,
       "githubAuthorId": 145923363,
       "prCreatedAt": "2026-12-29T08:31:52Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T09:29:37.869Z"
     },
     {
       "id": "pr-4997-b2fbd699faab-1e2a247845b0",
