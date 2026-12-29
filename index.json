@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Explicit 171-weight Keccak theta inverse kernel, exact 851-bit linear support, depth >= 10 XOR bound, and 24-round invKeccakF bijection",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.rotl EthLib.Cryptography.Hash.Keccak.theta EthLib.Cryptography.Hash.Keccak.keccakF EthLib.Cryptography.Hash.Keccak.State.get Max.max lambda ite PProd ctor cidx induct",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5036-8537d1caa989-668f736ed4f1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52515927069",
-      "updatedAt": "2026-12-29T15:26:23.033Z",
+      "updatedAt": "2026-12-29T15:26:31.420Z",
       "commentId": 8186314854,
       "githubAuthorId": 224195340,
       "prCreatedAt": "2026-12-29T13:00:24Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T15:26:31.420Z"
     },
     {
       "id": "pr-5035-4f0c314d4472-c79f87dc40a4",
