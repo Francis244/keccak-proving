@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact prime-field multiplicative frontier, sub-2^17 24-round EthLib.keccakF circuits, and end-to-end Gruen R1CS sumcheck over KoalaBear^5",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.keccakF EthLib.Cryptography.Hash.Keccak.State.bit Field.toCommRing CommRing.toCommSemiring CommSemiring.toSemiring NonUnitalNonAssocSemiring.toDistrib",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5052-06fa947743f1-4285a58db5bb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52541962572",
-      "updatedAt": "2026-12-29T17:59:47.807Z",
+      "updatedAt": "2026-12-29T18:00:00.788Z",
       "commentId": 8192884862,
       "githubAuthorId": 10135872,
       "prCreatedAt": "2026-12-29T16:50:15Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T18:00:00.788Z"
     },
     {
       "id": "pr-5057-98a296e20c48-b61326a62a0d",
