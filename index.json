@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Algebraic immunity of every Keccak chi coordinate is exactly two: no affine annihilator of chi or its complement, sharp quadratic annihilators (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.lane EthLib.Cryptography.Hash.Keccak.chi lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5002-5e0967bf5dd3-8003e22550f7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52464546896",
-      "updatedAt": "2026-12-29T10:53:11.623Z",
+      "updatedAt": "2026-12-29T10:53:19.234Z",
       "commentId": 8180333895,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-29T09:01:07Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T10:53:19.234Z"
     },
     {
       "id": "pr-3756-6f3bc4c37907-778162d7eead",
