@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak chi row FRI fold exact frontier: pair extraction, quadratic fold, unique bad challenge, characteristic-two collapse",
       "targets": "EthLib.Cryptography.Hash.Keccak.State AddMonoidWithOne.toNatCast AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing EthLib.Cryptography.Hash.Keccak.State.bit",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5091-8c647d469252-26119ccbb4ad.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52624329271",
-      "updatedAt": "2026-12-29T23:07:38.814Z",
+      "updatedAt": "2026-12-29T23:07:46.430Z",
       "commentId": 8201460631,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-29T22:05:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T23:07:46.430Z"
     },
     {
       "id": "pr-5090-242388d3c769-6181d9810959",
