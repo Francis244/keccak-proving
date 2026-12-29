@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "pr-4894-f15ff4a06c14-12c07d1eb916",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 4894,
+      "head": "f15ff4a06c14fecc4c28530f2290257f2a1aa842",
+      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact Annex C Boolean-pack separation counts, EthLib Keccak-f[1600] 100-packet witness dichotomy, and GF(2^192) Artin-Schreier layer_point soundness",
+      "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing Semifield.toCommSemiring Field.toSemifield CommSemiring.toSemiring Function.Injective Semiring.toAddCommMonoid",
+      "status": "credited",
+      "points": "960",
+      "walletTotalPoints": {
+        "impact_points": "299",
+        "initial_points": "7000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7299",
+        "problem": "keccak-proving",
+        "returned_points": "620",
+        "total_award_budgets": "448050",
+        "total_awarded": "443255",
+        "total_impact_points": "9289",
+        "total_initial_points": "433966",
+        "total_note_points": "10575",
+        "total_reserved_points": "4795",
+        "total_returned_points": "75711",
+        "transferable": false
+      },
+      "awardBudget": "1200",
+      "initialPaid": "960",
+      "impactReserve": "240",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-4894-f15ff4a06c14-12c07d1eb916",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-288-b26c6d63a8da-d4cb2582d849",
+            "points": "160",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: PR #288's AnnexC.PackChallenge.{packedValue, normalizedValue, challenges, verifier_pack_separation} is applied in gf128_raw_eq_sub / gf128_exact_separation to confine all GF(2^128) Boolean-pack collisions to {s : K | s^65536 = s}, which is then partitioned into the exact 43,808 bad / 21,728 injective split and lifted to 100-packet EthLib Keccak-f[1600] witness forgery/injectivity. This is not merely a citation or import; the separation theorem is a load-bearing lemma that the downstream result sharpens into an exact count and a full-state witnes",
+            "reason_hash": "a45dfcdaf01b356e27995fea81c5cec023d16792d5a7d50c6ef3397d781c8f67"
+          }
+        ],
+        "reason": "Only PR #288 (pr-288-b26c6d63a8da-d4cb2582d849) appears in allowed_evidence_refs and the eligible list. Its separation theorem is genuinely reused (not just cited) to close the open exact-count gap, anchor the 100-packet witness dichotomy, and motivate the GF(2^192) Artin-Schreier layer_point soundness proof. This is well-supported substantive reuse beyond routine infrastructure, warranting band2 (80 points). No band3-strength evidence is present (the downstream contribution is the novel exact split and Artin-Schreier analysis, not PR #288 itself). The remaining reserve of 160 points is not sp"
+      },
+      "dependencies": [
+        "pr-288-b26c6d63a8da-d4cb2582d849"
+      ],
+      "report": "reports/pr-4894-f15ff4a06c14-12c07d1eb916.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420200587",
+      "updatedAt": "2026-12-29T06:16:23.856Z",
+      "commentId": 8156895833,
+      "githubAuthorId": 32936676,
+      "prCreatedAt": "2026-12-28T16:28:43Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T17:52:20.861Z"
+    },
+    {
       "id": "pr-3796-6c2780734db6-da18552a6dc8",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -6132,74 +6200,6 @@
       "failureKind": "jury-rejection",
       "needsResume": false,
       "decidedAt": "2026-12-28T18:12:57.910Z"
-    },
-    {
-      "id": "pr-4894-f15ff4a06c14-12c07d1eb916",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 4894,
-      "head": "f15ff4a06c14fecc4c28530f2290257f2a1aa842",
-      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exact Annex C Boolean-pack separation counts, EthLib Keccak-f[1600] 100-packet witness dichotomy, and GF(2^192) Artin-Schreier layer_point soundness",
-      "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing Semifield.toCommSemiring Field.toSemifield CommSemiring.toSemiring Function.Injective Semiring.toAddCommMonoid",
-      "status": "credited",
-      "points": "960",
-      "walletTotalPoints": {
-        "impact_points": "299",
-        "initial_points": "7000",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "7299",
-        "problem": "keccak-proving",
-        "returned_points": "620",
-        "total_award_budgets": "448050",
-        "total_awarded": "443255",
-        "total_impact_points": "9289",
-        "total_initial_points": "433966",
-        "total_note_points": "10575",
-        "total_reserved_points": "4795",
-        "total_returned_points": "75711",
-        "transferable": false
-      },
-      "awardBudget": "1200",
-      "initialPaid": "960",
-      "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-4894-f15ff4a06c14-12c07d1eb916",
-        "status": "provisional",
-        "budget": 240,
-        "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-288-b26c6d63a8da-d4cb2582d849",
-            "points": "160",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure: PR #288's AnnexC.PackChallenge.{packedValue, normalizedValue, challenges, verifier_pack_separation} is applied in gf128_raw_eq_sub / gf128_exact_separation to confine all GF(2^128) Boolean-pack collisions to {s : K | s^65536 = s}, which is then partitioned into the exact 43,808 bad / 21,728 injective split and lifted to 100-packet EthLib Keccak-f[1600] witness forgery/injectivity. This is not merely a citation or import; the separation theorem is a load-bearing lemma that the downstream result sharpens into an exact count and a full-state witnes",
-            "reason_hash": "a45dfcdaf01b356e27995fea81c5cec023d16792d5a7d50c6ef3397d781c8f67"
-          }
-        ],
-        "reason": "Only PR #288 (pr-288-b26c6d63a8da-d4cb2582d849) appears in allowed_evidence_refs and the eligible list. Its separation theorem is genuinely reused (not just cited) to close the open exact-count gap, anchor the 100-packet witness dichotomy, and motivate the GF(2^192) Artin-Schreier layer_point soundness proof. This is well-supported substantive reuse beyond routine infrastructure, warranting band2 (80 points). No band3-strength evidence is present (the downstream contribution is the novel exact split and Artin-Schreier analysis, not PR #288 itself). The remaining reserve of 160 points is not sp"
-      },
-      "dependencies": [
-        "pr-288-b26c6d63a8da-d4cb2582d849"
-      ],
-      "report": "reports/pr-4894-f15ff4a06c14-12c07d1eb916.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52318734972",
-      "updatedAt": "2026-12-28T17:54:17.711Z",
-      "commentId": 8156895833,
-      "githubAuthorId": 32936676,
-      "prCreatedAt": "2026-12-28T16:28:43Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-28T17:52:20.861Z"
     },
     {
       "id": "pr-4892-b2b3c3064071-a1585e048e16",
