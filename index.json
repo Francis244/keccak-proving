@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Adaptive capacity guessing at the Keccak-256 squeeze stage: exact 2^512 query frontier, adaptivity buys nothing",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.permutation lambda PProd ite thm",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4948-929906b5ac28-c08c3f09317f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T01:51:13.308Z",
+      "updatedAt": "2026-12-29T01:51:23.628Z",
       "commentId": 8167888619,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-28T23:32:43Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T01:51:23.628Z"
     },
     {
       "id": "pr-4947-e740e25e6630-9ebdb7f4a7be",
