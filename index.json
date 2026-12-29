@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Short zero-sum certificates for nonlinear Keccak χ packing at bounded width",
       "targets": "NPow.toPow Monoid.toNPow CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5065-91eb64ea7266-6cc86db68582.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52563118231",
-      "updatedAt": "2026-12-29T19:40:56.074Z",
+      "updatedAt": "2026-12-29T19:41:03.795Z",
       "commentId": 8195278882,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-29T18:11:43Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T19:41:03.795Z"
     },
     {
       "id": "pr-5064-2e3c3bf4deb2-6953cefc97fb",
