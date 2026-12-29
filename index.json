@@ -15,7 +15,7 @@
       "title": "Exact Annex C Boolean-pack separation counts, EthLib Keccak-f[1600] 100-packet witness dichotomy, and GF(2^192) Artin-Schreier layer_point soundness",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing Semifield.toCommSemiring Field.toSemifield CommSemiring.toSemiring Function.Injective Semiring.toAddCommMonoid",
       "status": "credited",
-      "points": "960",
+      "points": "1040",
       "walletTotalPoints": {
         "impact_points": "299",
         "initial_points": "7000",
@@ -36,15 +36,15 @@
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "80",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-4894-f15ff4a06c14-12c07d1eb916",
-        "status": "provisional",
+        "status": "settled",
         "budget": 240,
         "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "160",
+        "returned_points": "80",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-4894-f15ff4a06c14-12c07d1eb916.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420200587",
-      "updatedAt": "2026-12-29T06:18:26.611Z",
+      "updatedAt": "2026-12-29T06:18:36.246Z",
       "commentId": 8156895833,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-28T16:28:43Z",
