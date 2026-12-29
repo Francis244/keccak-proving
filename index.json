@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Absorb-squeeze session frontier for Keccak-256 sponge: capacity retention at every call, exact session-split resumption",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.permutation EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.zcoord lambda ite thm PProd",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5011-47b5a0653f4a-622c1598f9c0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52488321277",
-      "updatedAt": "2026-12-29T13:26:37.373Z",
+      "updatedAt": "2026-12-29T13:26:46.799Z",
       "commentId": 8181620604,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-29T09:54:46Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T13:26:46.799Z"
     },
     {
       "id": "pr-5022-7653fa0a9e06-acbbcf150867",
