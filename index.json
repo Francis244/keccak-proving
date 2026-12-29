@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact two-call Even-Mansour key-recovery frontier for oneCallHash",
       "targets": "Equiv.Perm EthLib.Cryptography.LazyPermutation.oneCallHash AddCommMagma.toAdd AddCommSemigroup.toAddCommMagma AddCommMonoid.toAddCommSemigroup AddCommGroup.toAddCommMonoid DFunLike.coe EquivLike.toFunLike Equiv.instEquivLike",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5047-b99db841cdab-58e8df0e958e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52541962572",
-      "updatedAt": "2026-12-29T16:55:25.579Z",
+      "updatedAt": "2026-12-29T16:55:33.020Z",
       "commentId": 8190985106,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-29T15:42:12Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T16:55:33.020Z"
     },
     {
       "id": "pr-5045-216e0d0524ea-98d141a3194f",
