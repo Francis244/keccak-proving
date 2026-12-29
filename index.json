@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact t-fault error-correcting polynomial RMFE width frontier 2k-1+2t and Welch-Berlekamp soundness",
       "targets": "Function.Injective CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Polynomial.natDegree Distrib.toMul Polynomial.eval AddMonoidAlgebra.instMul EthLib.Cryptography.Hash.Keccak.LANES EthLib.Cryptography.Hash.Keccak.W Field",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4997-b2fbd699faab-1e2a247845b0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52442582110",
-      "updatedAt": "2026-12-29T09:40:28.019Z",
+      "updatedAt": "2026-12-29T09:40:35.073Z",
       "commentId": 8179660801,
       "githubAuthorId": 241789846,
       "prCreatedAt": "2026-12-29T08:35:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T09:40:35.073Z"
     },
     {
       "id": "pr-4994-971923dc02f4-c36794c3cb07",
