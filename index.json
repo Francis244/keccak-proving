@@ -15,7 +15,7 @@
       "title": "Keccak-256 circuits for uneven private batches with separate projection sets for 64 index pairs",
       "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
       "status": "credited",
-      "points": "120",
+      "points": "130",
       "walletTotalPoints": {
         "impact_points": "299",
         "initial_points": "7500",
@@ -36,15 +36,15 @@
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "10",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-4944-2b9c16f0e5b5-a38787e96120",
-        "status": "provisional",
+        "status": "settled",
         "budget": 30,
         "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "20",
+        "returned_points": "10",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-4944-2b9c16f0e5b5-a38787e96120.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420200587",
-      "updatedAt": "2026-12-29T06:24:44.017Z",
+      "updatedAt": "2026-12-29T06:24:52.443Z",
       "commentId": 8166351314,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-28T22:27:02Z",
