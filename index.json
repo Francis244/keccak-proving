@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Three-round Keccak chi gate-constraint zero-check sumcheck: exact two accepting challenges",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State Function.Injective EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.pi EthLib.Cryptography.Models.KeccakBits.rho EthLib.Cryptography.Models.KeccakBits.theta",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5090-242388d3c769-6181d9810959.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52614508416",
-      "updatedAt": "2026-12-29T23:04:43.715Z",
+      "updatedAt": "2026-12-29T23:04:50.076Z",
       "commentId": 8200853586,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-29T21:43:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T23:04:50.076Z"
     },
     {
       "id": "pr-5089-24154fbe0b5d-8fd79faf5daf",
