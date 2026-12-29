@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Forward-query node-growth, depth, root-iff, and keccak256Cost bounds for Keccak-256 MapGraph replay",
       "targets": "EthLib.Base.DMap EthLib.Cryptography.Sponge.MapGraph.Key EthLib.Cryptography.Sponge.MapGraph.Val EthLib.Cryptography.Sponge.MapGraph.KeyFn EthLib.Cryptography.Sponge.PermEntry EthLib.Cryptography.Sponge.SpongeState",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5040-04170c8685ac-8355cc14c450.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52515927069",
-      "updatedAt": "2026-12-29T15:48:27.949Z",
+      "updatedAt": "2026-12-29T15:48:36.307Z",
       "commentId": 8188058190,
       "githubAuthorId": 224196190,
       "prCreatedAt": "2026-12-29T14:03:19Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T15:48:36.307Z"
     },
     {
       "id": "pr-5037-bc5cc5c75509-f619b23d4687",
