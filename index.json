@@ -14,13 +14,15 @@
       "verification": "verified",
       "title": "Uniform PolyRMFE width equivalence for accumulated χ products across 30–64 channels, including five products at 32",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero Pi.instAdd Distrib.toAdd",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-34-d5012d393e53-f3a8c1925953"
+      ],
       "report": "reports/pr-5078-d77c55252fe4-6480b84e13d5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52614536134",
-      "updatedAt": "2026-12-29T21:15:05.612Z",
+      "updatedAt": "2026-12-29T21:15:14.796Z",
       "commentId": 8198313167,
       "githubAuthorId": 98682539,
       "prCreatedAt": "2026-12-29T20:05:18Z",
