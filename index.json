@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak theta single-bit differential is exact: flipping one input bit flips exactly eleven output bits (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.theta EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.zcoord lambda ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5049-9cc408f3f2b7-fe888e565d9a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52541962572",
-      "updatedAt": "2026-12-29T17:00:52.399Z",
+      "updatedAt": "2026-12-29T17:01:08.932Z",
       "commentId": 8192124605,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-29T16:22:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T17:01:08.932Z"
     },
     {
       "id": "pr-5047-b99db841cdab-58e8df0e958e",
