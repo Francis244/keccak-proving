@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak chi GKR sumcheck claim Hessian exact frontier: quadratic interactions exactly on the cycle edges, coefficient the eq-weight",
       "targets": "EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.State lambda ite thm NeZero cond",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4949-62ac63449c18-e9103ac91c2e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T02:06:09.378Z",
+      "updatedAt": "2026-12-29T02:06:20.395Z",
       "commentId": 8168452108,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-28T23:57:52Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T02:06:20.395Z"
     },
     {
       "id": "pr-4957-9d7de7b8dabd-85b9ca2fea00",
