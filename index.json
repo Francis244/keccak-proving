@@ -14,19 +14,25 @@
       "verification": "verified",
       "title": "Keccak-256 circuits for four private edits using paths of differences between templates",
       "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-4608-d3e312d31d3b-ba71839a7dc7"
       ],
       "report": "reports/pr-5013-9cc311ea51ab-36dacdade6f6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52488321277",
-      "updatedAt": "2026-12-29T12:01:59.693Z",
+      "updatedAt": "2026-12-29T12:02:06.857Z",
       "commentId": 8181983999,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-29T10:09:19Z",
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-29T12:02:06.857Z"
     },
     {
       "id": "pr-5008-7530fefae5bc-d9907ef47d7c",
