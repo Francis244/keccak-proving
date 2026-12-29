@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact minimum bisection width 50 and cut formula of the 25-lane Keccak theta graph",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.get EthLib.Cryptography.Hash.Keccak.theta SDiff.sdiff lambda thm NeZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4998-26e63da1aa27-4a8917fb6e1a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52442582110",
-      "updatedAt": "2026-12-29T10:03:04.680Z",
+      "updatedAt": "2026-12-29T10:03:11.320Z",
       "commentId": 8179787433,
       "githubAuthorId": 224195527,
       "prCreatedAt": "2026-12-29T08:41:06Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T10:03:11.320Z"
     },
     {
       "id": "pr-4999-70045dd04f52-eded7cf56729",
