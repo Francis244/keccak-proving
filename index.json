@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact common fixed sector of EthLib Keccak pi, theta, chi and iotaWith: zero and all-ones, rc dichotomy",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.pi EthLib.Cryptography.Hash.Keccak.State.get EthLib.Cryptography.Hash.Keccak.State.column EthLib.Cryptography.Hash.Keccak.theta EthLib.Cryptography.Hash.Keccak.State.zero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5056-c88261b3bf1d-0ab6e8cbfcf2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52541962572",
-      "updatedAt": "2026-12-29T19:06:57.500Z",
+      "updatedAt": "2026-12-29T19:07:06.663Z",
       "commentId": 8194081021,
       "githubAuthorId": 280390123,
       "prCreatedAt": "2026-12-29T17:26:07Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T19:07:06.663Z"
     },
     {
       "id": "pr-2586-ce29ecc0f87d-a13f1b1aaf81",
