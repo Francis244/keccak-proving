@@ -21,13 +21,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-4944-2b9c16f0e5b5-a38787e96120",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-4608-d3e312d31d3b-ba71839a7dc7",
+            "points": "20",
+            "reason_excerpt": "Substantive reuse extends beyond an import or citation: the downstream proof uses the earlier artifact's projection masks, job coordinates, projection algebra and early-layer wiring in its cross-template construction, and applies Four.result in its retained single-template schedule. These are specialized mathematical components whose replacement would require reconstructing relevant proof machinery. Two bands recognize that demonstrated reuse without attributing the downstream four-group reconstruction and per-position improvements to the dependency.",
+            "reason_hash": "aa2600c77377c665e5729d2d4f68a83a92e8b536ff58ff667d140ca972dd9b69"
+          }
+        ],
+        "reason": "Award 20 points from the existing 30-point reserve. The bounded eligible excerpt establishes the earlier single-template circuit construction, and the downstream record identifies concrete mathematical reuse with independently verified proof-body use. The evidence supports substantive dependency impact, but not unusually strong impact warranting a third band. The retained single-template alternative is not counted as a separate award, and no additional credit is assigned for transitive imports or identity arrangements. The remaining 10 points return to the downstream contributor; the upfront p"
+      },
       "dependencies": [
         "pr-4608-d3e312d31d3b-ba71839a7dc7"
       ],
       "report": "reports/pr-4944-2b9c16f0e5b5-a38787e96120.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T01:32:19.823Z",
+      "updatedAt": "2026-12-29T01:32:27.068Z",
       "commentId": 8166351314,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-28T22:27:02Z",
