@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Triple-product binary RMFE for Keccak slice packs needs field width at least 3k-2 (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.LANES EthLib.Cryptography.Hash.Keccak.W Semifield.toCommSemiring Field.toSemifield CommSemiring.toSemiring Field.toDivisionRing Ring.toAddCommGroup DivisionRing.toRing Algebra.toModule Distrib.toAdd",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4960-994c5dfbcf6d-19150993ad3c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T02:35:05.997Z",
+      "updatedAt": "2026-12-29T02:35:12.366Z",
       "commentId": 8171372807,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-29T02:10:02Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T02:35:12.366Z"
     },
     {
       "id": "pr-4959-4aa10f0bdf67-2052a0edf9d0",
