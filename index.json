@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Three Keccak rounds under a rate/capacity split: exact one-way communication 512 and 1088 bits",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.round lambda dite thm",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4951-af6720a9ba29-245e622a7396.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T02:18:09.894Z",
+      "updatedAt": "2026-12-29T02:18:18.496Z",
       "commentId": 8168863670,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-29T00:14:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T02:18:18.496Z"
     },
     {
       "id": "pr-4957-9d7de7b8dabd-85b9ca2fea00",
