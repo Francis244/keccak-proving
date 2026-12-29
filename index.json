@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak-f[1600] bit-model permutation is bijective: every round and the 24-round permutation have unique preimages (formal)",
       "targets": "Function.Bijective EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.round EthLib.Cryptography.Models.KeccakBits.permutation EthLib.Cryptography.Models.KeccakBits.theta",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5044-0eac55b63fc9-4882569467b7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52541962572",
-      "updatedAt": "2026-12-29T16:28:22.837Z",
+      "updatedAt": "2026-12-29T16:28:31.257Z",
       "commentId": 8189115336,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-29T14:39:54Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T16:28:31.257Z"
     },
     {
       "id": "pr-5043-bbb8342161ca-ad92dd0aee77",
