@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact sum of widths for row and column readout of Keccak χ products",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5048-8556e7daba24-26357a6aba0b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52541962572",
-      "updatedAt": "2026-12-29T17:23:24.409Z",
+      "updatedAt": "2026-12-29T17:23:33.643Z",
       "commentId": 8192130391,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-29T16:21:25Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T17:23:33.643Z"
     },
     {
       "id": "pr-5051-e1e8129b8663-f387891f1f3e",
