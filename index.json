@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "pr-4944-2b9c16f0e5b5-a38787e96120",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 4944,
+      "head": "2b9c16f0e5b511f93c479e7167b3f16b50c3d0d3",
+      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Keccak-256 circuits for uneven private batches with separate projection sets for 64 index pairs",
+      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
+      "status": "credited",
+      "points": "120",
+      "walletTotalPoints": {
+        "impact_points": "299",
+        "initial_points": "7500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7799",
+        "problem": "keccak-proving",
+        "returned_points": "620",
+        "total_award_budgets": "459300",
+        "total_awarded": "454350",
+        "total_impact_points": "9289",
+        "total_initial_points": "445061",
+        "total_note_points": "10575",
+        "total_reserved_points": "4950",
+        "total_returned_points": "77806",
+        "transferable": false
+      },
+      "awardBudget": "150",
+      "initialPaid": "120",
+      "impactReserve": "30",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-4944-2b9c16f0e5b5-a38787e96120",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-4608-d3e312d31d3b-ba71839a7dc7",
+            "points": "20",
+            "reason_excerpt": "Substantive reuse extends beyond an import or citation: the downstream proof uses the earlier artifact's projection masks, job coordinates, projection algebra and early-layer wiring in its cross-template construction, and applies Four.result in its retained single-template schedule. These are specialized mathematical components whose replacement would require reconstructing relevant proof machinery. Two bands recognize that demonstrated reuse without attributing the downstream four-group reconstruction and per-position improvements to the dependency.",
+            "reason_hash": "aa2600c77377c665e5729d2d4f68a83a92e8b536ff58ff667d140ca972dd9b69"
+          }
+        ],
+        "reason": "Award 20 points from the existing 30-point reserve. The bounded eligible excerpt establishes the earlier single-template circuit construction, and the downstream record identifies concrete mathematical reuse with independently verified proof-body use. The evidence supports substantive dependency impact, but not unusually strong impact warranting a third band. The retained single-template alternative is not counted as a separate award, and no additional credit is assigned for transitive imports or identity arrangements. The remaining 10 points return to the downstream contributor; the upfront p"
+      },
+      "dependencies": [
+        "pr-4608-d3e312d31d3b-ba71839a7dc7"
+      ],
+      "report": "reports/pr-4944-2b9c16f0e5b5-a38787e96120.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420200587",
+      "updatedAt": "2026-12-29T06:23:31.188Z",
+      "commentId": 8166351314,
+      "githubAuthorId": 32936676,
+      "prCreatedAt": "2026-12-28T22:27:02Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T01:29:12.704Z"
+    },
+    {
       "id": "pr-4941-8e0d9cc87b4b-3a370e262bc4",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -3773,74 +3841,6 @@
       "failureKind": "intake-target",
       "needsResume": false,
       "decidedAt": "2026-12-29T01:34:00.274Z"
-    },
-    {
-      "id": "pr-4944-2b9c16f0e5b5-a38787e96120",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 4944,
-      "head": "2b9c16f0e5b511f93c479e7167b3f16b50c3d0d3",
-      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Keccak-256 circuits for uneven private batches with separate projection sets for 64 index pairs",
-      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "credited",
-      "points": "120",
-      "walletTotalPoints": {
-        "impact_points": "299",
-        "initial_points": "7500",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "7799",
-        "problem": "keccak-proving",
-        "returned_points": "620",
-        "total_award_budgets": "459300",
-        "total_awarded": "454350",
-        "total_impact_points": "9289",
-        "total_initial_points": "445061",
-        "total_note_points": "10575",
-        "total_reserved_points": "4950",
-        "total_returned_points": "77806",
-        "transferable": false
-      },
-      "awardBudget": "150",
-      "initialPaid": "120",
-      "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-4944-2b9c16f0e5b5-a38787e96120",
-        "status": "provisional",
-        "budget": 30,
-        "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-4608-d3e312d31d3b-ba71839a7dc7",
-            "points": "20",
-            "reason_excerpt": "Substantive reuse extends beyond an import or citation: the downstream proof uses the earlier artifact's projection masks, job coordinates, projection algebra and early-layer wiring in its cross-template construction, and applies Four.result in its retained single-template schedule. These are specialized mathematical components whose replacement would require reconstructing relevant proof machinery. Two bands recognize that demonstrated reuse without attributing the downstream four-group reconstruction and per-position improvements to the dependency.",
-            "reason_hash": "aa2600c77377c665e5729d2d4f68a83a92e8b536ff58ff667d140ca972dd9b69"
-          }
-        ],
-        "reason": "Award 20 points from the existing 30-point reserve. The bounded eligible excerpt establishes the earlier single-template circuit construction, and the downstream record identifies concrete mathematical reuse with independently verified proof-body use. The evidence supports substantive dependency impact, but not unusually strong impact warranting a third band. The retained single-template alternative is not counted as a separate award, and no additional credit is assigned for transitive imports or identity arrangements. The remaining 10 points return to the downstream contributor; the upfront p"
-      },
-      "dependencies": [
-        "pr-4608-d3e312d31d3b-ba71839a7dc7"
-      ],
-      "report": "reports/pr-4944-2b9c16f0e5b5-a38787e96120.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T01:32:37.388Z",
-      "commentId": 8166351314,
-      "githubAuthorId": 32936676,
-      "prCreatedAt": "2026-12-28T22:27:02Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-29T01:29:12.704Z"
     },
     {
       "id": "pr-4936-b1383bceaa46-08d0df66946b",
