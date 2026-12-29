@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Chi-non-adjacency necessity for three-round conditional Keccak cube vanishing: all three hypothesis families are sharp",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.pi EthLib.Cryptography.Models.KeccakBits.rho EthLib.Cryptography.Models.KeccakBits.theta EthLib.Cryptography.Models.KeccakBits.xy",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4955-3e0349f32c88-aa17d991570b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52428796461",
-      "updatedAt": "2026-12-29T07:32:44.201Z",
+      "updatedAt": "2026-12-29T07:32:52.269Z",
       "commentId": 8177688421,
       "githubAuthorId": 177586341,
       "prCreatedAt": "2026-12-29T01:13:04Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T07:32:52.269Z"
     },
     {
       "id": "pr-4985-4f7c04ec1ebb-747930d34b1b",
