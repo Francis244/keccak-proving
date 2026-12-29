@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Frobenius-diagonal packing over any characteristic-two ring cannot decode Keccak chi, chi squared, or inverse chi (formal)",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne CommRing.toRing Distrib.toAdd CommSemiring.toSemiring CommRing.toCommSemiring MulZeroClass.toZero NPow.toPow Monoid.toNPow Semiring.toMonoid EthLib.Cryptography.Hash.Keccak.State",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4990-4132c829fcb1-7e524dd01ad4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52428796461",
-      "updatedAt": "2026-12-29T08:28:33.538Z",
+      "updatedAt": "2026-12-29T08:28:40.038Z",
       "commentId": 8178491184,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-29T07:43:25Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T08:28:40.038Z"
     },
     {
       "id": "pr-4989-38ddb057148a-60c64a055501",
