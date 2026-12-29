@@ -14,13 +14,15 @@
       "verification": "verified",
       "title": "Sharing four-corner differences across overlapping edit tables in full Keccak-256 circuits",
       "targets": "MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-5013-9cc311ea51ab-36dacdade6f6"
+      ],
       "report": "reports/pr-5083-3caba29817f6-2032feec11b6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52614508416",
-      "updatedAt": "2026-12-29T22:14:44.602Z",
+      "updatedAt": "2026-12-29T22:15:01.444Z",
       "commentId": 8199255482,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-29T20:41:32Z",
