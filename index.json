@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Coordinate symmetry group of the Keccak chi row is exactly C5: every commuting coordinate bijection is a rotation, and every rotation commutes (formal)",
       "targets": "Function.Bijective EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.lane EthLib.Cryptography.Hash.Keccak.chi lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5005-f4ebeda6c935-007aca52bbe3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52464546896",
-      "updatedAt": "2026-12-29T11:29:04.251Z",
+      "updatedAt": "2026-12-29T11:29:14.031Z",
       "commentId": 8180601563,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-29T09:13:32Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T11:29:14.031Z"
     },
     {
       "id": "pr-5004-b5bee0455df5-f0aa9212a712",
