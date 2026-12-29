@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Prime-divisibility packing of Keccak chi AND channels: squared-prime threshold exact",
       "targets": "Dvd.dvd EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.xy lambda thm NeZero dite ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4958-727508e873ec-d2fb0f472912.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T02:47:24.098Z",
+      "updatedAt": "2026-12-29T02:47:31.144Z",
       "commentId": 8170919667,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-29T01:49:02Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T02:47:31.144Z"
     },
     {
       "id": "pr-4960-994c5dfbcf6d-19150993ad3c",
