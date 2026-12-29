@@ -21,13 +21,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-4941-8e0d9cc87b4b-3a370e262bc4",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-4858-85ff8d58f0ac-ab3339262bc7",
+            "points": "20",
+            "reason_excerpt": "The pr-4941 proof body opens the credited bundle and invokes priorResult := B_331fda...Contribution.result to convert the newly constructed nine-term reader into the required additive single-product decoder. This is a substantive, verified dependency beyond citation-only or routine infrastructure.",
+            "reason_hash": "a145e175ed7674f58462c4b5404a6f2c381976fd72ba21c0ab557548cc920cb3"
+          }
+        ],
+        "reason": "pr-4858 is used in the downstream proof as the nontrivial bridge from the derived nine-term decoding hypothesis to the final additive decoder, making it a meaningful mathematical dependency for pr-4941."
+      },
       "dependencies": [
         "pr-4858-85ff8d58f0ac-ab3339262bc7"
       ],
       "report": "reports/pr-4941-8e0d9cc87b4b-3a370e262bc4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T00:58:55.238Z",
+      "updatedAt": "2026-12-29T00:59:01.981Z",
       "commentId": 8165894610,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-28T22:05:56Z",
