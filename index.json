@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Two-round Keccak chi AND sumcheck: exact accepting challenge pairs",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.pi EthLib.Cryptography.Models.KeccakBits.rho",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5057-98a296e20c48-b61326a62a0d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52541962572",
-      "updatedAt": "2026-12-29T18:06:35.158Z",
+      "updatedAt": "2026-12-29T18:06:43.728Z",
       "commentId": 8193953123,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-29T17:27:09Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T18:06:43.728Z"
     },
     {
       "id": "pr-5054-9c1d1a0ced94-bb542b8bd4ae",
