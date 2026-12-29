@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Advance-or-fix transformation packing of Keccak chi AND channels: five-cycle exact",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.xy lambda ite thm",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4964-4b5b8b0a9456-0fa11b32c3be.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T03:24:41.250Z",
+      "updatedAt": "2026-12-29T03:24:48.560Z",
       "commentId": 8172381189,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-29T02:58:09Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T03:24:48.560Z"
     },
     {
       "id": "pr-4965-61dd9cd3377a-6af155a43468",
