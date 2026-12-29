@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak column-wise row-permutation symmetry is exact: theta always commutes, chi commutes iff all column permutations agree (formal)",
       "targets": "Function.Bijective EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.theta EthLib.Cryptography.Models.KeccakBits.chi lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5051-e1e8129b8663-f387891f1f3e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52541962572",
-      "updatedAt": "2026-12-29T17:40:08.882Z",
+      "updatedAt": "2026-12-29T17:40:17.711Z",
       "commentId": 8192826111,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-29T16:47:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T17:40:17.711Z"
     },
     {
       "id": "pr-5050-0024e8726597-5e72c7489800",
