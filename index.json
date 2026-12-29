@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Three-round Keccak-f[1600] linear trail frontier: trail correlation at most 2^-6 for every nonzero final mask (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State Pi.instFintype NPow.toPow Monoid.toNPow EthLib.Cryptography.Models.KeccakBits.round lambda abs ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4976-6f83dda27fa4-367da0258a9f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420200587",
-      "updatedAt": "2026-12-29T04:56:51.884Z",
+      "updatedAt": "2026-12-29T04:57:00.365Z",
       "commentId": 8174181546,
       "githubAuthorId": 280229510,
       "prCreatedAt": "2026-12-29T04:23:11Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T04:57:00.365Z"
     },
     {
       "id": "pr-3536-eca3348d08ef-f86d5c512d10",
