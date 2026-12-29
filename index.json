@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact joint Keccak-256/512 sponge frontier: budget flips at 72/136/144 bytes, lane 9-16 dichotomy (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.blockCount EthLib.Cryptography.Hash.Keccak.RATE_256 EthLib.Cryptography.Hash.Keccak.RATE_512 EthLib.Cryptography.Hash.Keccak.ROUNDS EthLib.Cryptography.Hash.Keccak.State",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4959-4aa10f0bdf67-2052a0edf9d0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T02:32:16.229Z",
+      "updatedAt": "2026-12-29T02:32:23.695Z",
       "commentId": 8171398711,
       "githubAuthorId": 279906108,
       "prCreatedAt": "2026-12-29T02:09:08Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T02:32:23.695Z"
     },
     {
       "id": "pr-4954-68a6b39efed8-560cd45ae8e1",
