@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact empty-pad necessity frontier for Keccak sponge indifferentiability",
       "targets": "EthLib.Cryptography.Sponge.SpongeState EthLib.Cryptography.Sponge.SpongeState.out EthLib.Cryptography.Sponge.absorbAll Function.comp EthLib.Cryptography.Indifferentiability.Indifferentiable ENNReal.instLE ENNReal.instOne ENNReal.instAdd",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4982-b2964473a781-79274f3a5159.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52428796461",
-      "updatedAt": "2026-12-29T07:03:00.782Z",
+      "updatedAt": "2026-12-29T07:03:09.146Z",
       "commentId": 8176592317,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-29T06:18:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T07:03:09.146Z"
     },
     {
       "id": "pr-4983-ce73ed84d34d-a8c195917b07",
