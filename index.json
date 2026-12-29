@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "pr-4941-8e0d9cc87b4b-3a370e262bc4",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 4941,
+      "head": "8e0d9cc87b4be5bf27ab9e6de444ff3d7ad113d7",
+      "wallet": "0xabfc1b8bd5dd1a9c3383cf60c9388f35558b9bad",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Eight accumulated products certify linear decoding of 64-channel Keccak χ packing",
+      "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Pi.instAdd Distrib.toAdd AddMonoidAlgebra.semiring Preorder.toLT WithBot.instPreorder Polynomial.degree WithBot.instNatCast AddMonoidWithOne.toOne",
+      "status": "credited",
+      "points": "120",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "8180",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8180",
+        "problem": "keccak-proving",
+        "returned_points": "1420",
+        "total_award_budgets": "456275",
+        "total_awarded": "451355",
+        "total_impact_points": "9289",
+        "total_initial_points": "442066",
+        "total_note_points": "10575",
+        "total_reserved_points": "4920",
+        "total_returned_points": "77231",
+        "transferable": false
+      },
+      "awardBudget": "150",
+      "initialPaid": "120",
+      "impactReserve": "30",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-4941-8e0d9cc87b4b-3a370e262bc4",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-4858-85ff8d58f0ac-ab3339262bc7",
+            "points": "20",
+            "reason_excerpt": "The pr-4941 proof body opens the credited bundle and invokes priorResult := B_331fda...Contribution.result to convert the newly constructed nine-term reader into the required additive single-product decoder. This is a substantive, verified dependency beyond citation-only or routine infrastructure.",
+            "reason_hash": "a145e175ed7674f58462c4b5404a6f2c381976fd72ba21c0ab557548cc920cb3"
+          }
+        ],
+        "reason": "pr-4858 is used in the downstream proof as the nontrivial bridge from the derived nine-term decoding hypothesis to the final additive decoder, making it a meaningful mathematical dependency for pr-4941."
+      },
+      "dependencies": [
+        "pr-4858-85ff8d58f0ac-ab3339262bc7"
+      ],
+      "report": "reports/pr-4941-8e0d9cc87b4b-3a370e262bc4.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420200587",
+      "updatedAt": "2026-12-29T06:21:36.201Z",
+      "commentId": 8165894610,
+      "githubAuthorId": 57105473,
+      "prCreatedAt": "2026-12-28T22:05:56Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T00:56:52.040Z"
+    },
+    {
       "id": "pr-4926-40faac794fd2-db866da8f381",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -3992,74 +4060,6 @@
       "failureKind": "jury-rejection",
       "needsResume": false,
       "decidedAt": "2026-12-29T01:07:31.644Z"
-    },
-    {
-      "id": "pr-4941-8e0d9cc87b4b-3a370e262bc4",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 4941,
-      "head": "8e0d9cc87b4be5bf27ab9e6de444ff3d7ad113d7",
-      "wallet": "0xabfc1b8bd5dd1a9c3383cf60c9388f35558b9bad",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Eight accumulated products certify linear decoding of 64-channel Keccak χ packing",
-      "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Pi.instAdd Distrib.toAdd AddMonoidAlgebra.semiring Preorder.toLT WithBot.instPreorder Polynomial.degree WithBot.instNatCast AddMonoidWithOne.toOne",
-      "status": "credited",
-      "points": "120",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "8180",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "8180",
-        "problem": "keccak-proving",
-        "returned_points": "1420",
-        "total_award_budgets": "456275",
-        "total_awarded": "451355",
-        "total_impact_points": "9289",
-        "total_initial_points": "442066",
-        "total_note_points": "10575",
-        "total_reserved_points": "4920",
-        "total_returned_points": "77231",
-        "transferable": false
-      },
-      "awardBudget": "150",
-      "initialPaid": "120",
-      "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-4941-8e0d9cc87b4b-3a370e262bc4",
-        "status": "provisional",
-        "budget": 30,
-        "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-4858-85ff8d58f0ac-ab3339262bc7",
-            "points": "20",
-            "reason_excerpt": "The pr-4941 proof body opens the credited bundle and invokes priorResult := B_331fda...Contribution.result to convert the newly constructed nine-term reader into the required additive single-product decoder. This is a substantive, verified dependency beyond citation-only or routine infrastructure.",
-            "reason_hash": "a145e175ed7674f58462c4b5404a6f2c381976fd72ba21c0ab557548cc920cb3"
-          }
-        ],
-        "reason": "pr-4858 is used in the downstream proof as the nontrivial bridge from the derived nine-term decoding hypothesis to the final additive decoder, making it a meaningful mathematical dependency for pr-4941."
-      },
-      "dependencies": [
-        "pr-4858-85ff8d58f0ac-ab3339262bc7"
-      ],
-      "report": "reports/pr-4941-8e0d9cc87b4b-3a370e262bc4.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420083990",
-      "updatedAt": "2026-12-29T00:59:12.072Z",
-      "commentId": 8165894610,
-      "githubAuthorId": 57105473,
-      "prCreatedAt": "2026-12-28T22:05:56Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-29T00:56:52.040Z"
     },
     {
       "id": "pr-4934-d5bff8549391-ab5214118109",
