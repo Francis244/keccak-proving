@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "pr-4926-40faac794fd2-db866da8f381",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 4926,
+      "head": "40faac794fd223fd5d84e7b674358f8a6a86977d",
+      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Sharing Keccak-256 products across private templates in one circuit for arbitrary request sets",
+      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "299",
+        "initial_points": "7380",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7679",
+        "problem": "keccak-proving",
+        "returned_points": "620",
+        "total_award_budgets": "453150",
+        "total_awarded": "448260",
+        "total_impact_points": "9289",
+        "total_initial_points": "438971",
+        "total_note_points": "10575",
+        "total_reserved_points": "4890",
+        "total_returned_points": "76636",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-4926-40faac794fd2-db866da8f381",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-4608-d3e312d31d3b-ba71839a7dc7",
+            "points": "62",
+            "reason_excerpt": "Verified proof-body use of Four.result inside Joint.single: the downstream cross-template construction reuses #4608's projection masks, job coordinates, projection algebra and early-layer wiring, retains its single-template bound as a special case, and benchmarks its savings (1,698,549 ANDs on the displayed batch) directly against eight #4608 schedules. This is substantive, independently verified mathematical reuse beyond routine infrastructure, though the demonstrated savings are modest and confined to one downstream result, so it falls short of band3. Two bands (62 points) are allocated; the",
+            "reason_hash": "cf1f9c40e15f2cde6655438b0881ac5783341e09235640b9e3b5d394d7992c0e"
+          }
+        ],
+        "reason": "Only one eligible dependency, pr-4608, shows genuine substantive mathematical reuse: its theorem Four.result is used in the proof body of Joint.single, its masks and projection algebra are reused throughout the cross-template construction, and the downstream claim explicitly retains and improves on the #4608 single-template bound. This merits band2 (well-supported substantive reuse beyond routine infrastructure), not band3, since the demonstrated impact is a single downstream extension with modest relative savings. Two of the three total bands are allocated (62 of 95 points); the unallocated r"
+      },
+      "dependencies": [
+        "pr-4608-d3e312d31d3b-ba71839a7dc7"
+      ],
+      "report": "reports/pr-4926-40faac794fd2-db866da8f381.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420200587",
+      "updatedAt": "2026-12-29T06:19:00.297Z",
+      "commentId": 8162752075,
+      "githubAuthorId": 32936676,
+      "prCreatedAt": "2026-12-28T20:05:07Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-28T22:26:22.809Z"
+    },
+    {
       "id": "pr-4894-f15ff4a06c14-12c07d1eb916",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -4630,74 +4698,6 @@
       "failureKind": "jury-rejection",
       "needsResume": false,
       "decidedAt": "2026-12-28T22:44:39.746Z"
-    },
-    {
-      "id": "pr-4926-40faac794fd2-db866da8f381",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 4926,
-      "head": "40faac794fd223fd5d84e7b674358f8a6a86977d",
-      "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Sharing Keccak-256 products across private templates in one circuit for arbitrary request sets",
-      "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "299",
-        "initial_points": "7380",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "7679",
-        "problem": "keccak-proving",
-        "returned_points": "620",
-        "total_award_budgets": "453150",
-        "total_awarded": "448260",
-        "total_impact_points": "9289",
-        "total_initial_points": "438971",
-        "total_note_points": "10575",
-        "total_reserved_points": "4890",
-        "total_returned_points": "76636",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-4926-40faac794fd2-db866da8f381",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-4608-d3e312d31d3b-ba71839a7dc7",
-            "points": "62",
-            "reason_excerpt": "Verified proof-body use of Four.result inside Joint.single: the downstream cross-template construction reuses #4608's projection masks, job coordinates, projection algebra and early-layer wiring, retains its single-template bound as a special case, and benchmarks its savings (1,698,549 ANDs on the displayed batch) directly against eight #4608 schedules. This is substantive, independently verified mathematical reuse beyond routine infrastructure, though the demonstrated savings are modest and confined to one downstream result, so it falls short of band3. Two bands (62 points) are allocated; the",
-            "reason_hash": "cf1f9c40e15f2cde6655438b0881ac5783341e09235640b9e3b5d394d7992c0e"
-          }
-        ],
-        "reason": "Only one eligible dependency, pr-4608, shows genuine substantive mathematical reuse: its theorem Four.result is used in the proof body of Joint.single, its masks and projection algebra are reused throughout the cross-template construction, and the downstream claim explicitly retains and improves on the #4608 single-template bound. This merits band2 (well-supported substantive reuse beyond routine infrastructure), not band3, since the demonstrated impact is a single downstream extension with modest relative savings. Two of the three total bands are allocated (62 of 95 points); the unallocated r"
-      },
-      "dependencies": [
-        "pr-4608-d3e312d31d3b-ba71839a7dc7"
-      ],
-      "report": "reports/pr-4926-40faac794fd2-db866da8f381.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52389522694",
-      "updatedAt": "2026-12-28T22:29:13.349Z",
-      "commentId": 8162752075,
-      "githubAuthorId": 32936676,
-      "prCreatedAt": "2026-12-28T20:05:07Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-28T22:26:22.809Z"
     },
     {
       "id": "pr-4929-7adc62977533-8c086af65a60",
