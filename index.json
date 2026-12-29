@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact even-slice bank one-way frontier for Keccak theta: 160 bits, column parities replace Alice's 800",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State NPow.toPow Monoid.toNPow EthLib.Cryptography.Models.KeccakBits.theta lambda ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5069-9993ac76017b-2e31a76237e4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52593240893",
-      "updatedAt": "2026-12-29T20:10:08.877Z",
+      "updatedAt": "2026-12-29T20:10:17.265Z",
       "commentId": 8196453212,
       "githubAuthorId": 279905927,
       "prCreatedAt": "2026-12-29T18:56:58Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-29T20:10:17.265Z"
     },
     {
       "id": "pr-5070-6af70b94a0f0-36abb39aa2f7",
