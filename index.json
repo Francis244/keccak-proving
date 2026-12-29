@@ -15,7 +15,7 @@
       "title": "Eight accumulated products certify linear decoding of 64-channel Keccak χ packing",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Pi.instAdd Distrib.toAdd AddMonoidAlgebra.semiring Preorder.toLT WithBot.instPreorder Polynomial.degree WithBot.instNatCast AddMonoidWithOne.toOne",
       "status": "credited",
-      "points": "120",
+      "points": "130",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "8180",
@@ -36,15 +36,15 @@
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "10",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-4941-8e0d9cc87b4b-3a370e262bc4",
-        "status": "provisional",
+        "status": "settled",
         "budget": 30,
         "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "20",
+        "returned_points": "10",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-4941-8e0d9cc87b4b-3a370e262bc4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52420200587",
-      "updatedAt": "2026-12-29T06:22:57.041Z",
+      "updatedAt": "2026-12-29T06:23:06.043Z",
       "commentId": 8165894610,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-28T22:05:56Z",
