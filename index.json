@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact active-AND frontier of a single-bit Keccak fault through theta-rho-pi: 22 chi AND gates at every position (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a0 EthLib.Cryptography.Hash.Keccak.State.a1 EthLib.Cryptography.Hash.Keccak.State.a2 EthLib.Cryptography.Hash.Keccak.State.a3",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5107-cf1f8e889eb0-be31a3b6124d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52659644677",
-      "updatedAt": "2026-12-30T03:20:40.803Z",
+      "updatedAt": "2026-12-30T03:20:49.876Z",
       "commentId": 8207570902,
       "githubAuthorId": 279906108,
       "prCreatedAt": "2026-12-30T02:35:25Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T03:20:49.876Z"
     },
     {
       "id": "pr-5109-974e6aa8ec6d-13dd85186ba4",
