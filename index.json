@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Winternitz checksum chain frontier for Keccak hash chains: l2 checksum chains suffice iff w^l2 > l1(w-1)",
       "targets": "NPow.toPow Monoid.toNPow EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.a20 EthLib.Cryptography.Hash.Keccak.chi EthLib.Cryptography.Hash.Keccak.State.a21 EthLib.Cryptography.Hash.Keccak.State.a22 lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5170-342b2c034ce6-14d4c95eb734.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52809947159",
-      "updatedAt": "2026-12-30T19:39:38.647Z",
+      "updatedAt": "2026-12-30T19:39:46.176Z",
       "commentId": 8231240035,
       "githubAuthorId": 280403791,
       "prCreatedAt": "2026-12-30T18:49:23Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T19:39:46.176Z"
     },
     {
       "id": "pr-5171-5e343c742d0a-4bfe85ad49b9",
