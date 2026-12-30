@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact simulator state budget for Keccak-256 sponge indifferentiability: 512 bits per programmed capacity",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State NPow.toPow Monoid.toNPow Pi.instFintype lambda dite thm",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5138-2874f61fd80f-fa31704fd958.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52701046467",
-      "updatedAt": "2026-12-30T12:00:46.114Z",
+      "updatedAt": "2026-12-30T12:00:53.418Z",
       "commentId": 8219250074,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-30T11:21:53Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T12:00:53.418Z"
     },
     {
       "id": "pr-3470-03ee838793ba-524e1d162354",
