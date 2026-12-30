@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact sequential-depth frontier for iterated Keccak: depth n necessary and sufficient at unbounded width",
       "targets": "EthLib.Cryptography.Hash.Keccak.ROUNDS Name Candidate Expr depth lambda eval iter induct all ctors input const isRec true isReflexive false isUnsafe kind numIndices numNested numParams ctor cidx numFields brecOn below PProd rec rule",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5149-47135d1c332e-3c0f983bde11.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52750313510",
-      "updatedAt": "2026-12-30T16:19:50.597Z",
+      "updatedAt": "2026-12-30T16:19:57.418Z",
       "commentId": 8220508837,
       "githubAuthorId": 280396766,
       "prCreatedAt": "2026-12-30T12:13:27Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T16:19:57.418Z"
     },
     {
       "id": "pr-3617-9d415fd09fc4-1f89dd7c383b",
