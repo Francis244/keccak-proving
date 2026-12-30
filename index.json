@@ -14,13 +14,15 @@
       "verification": "verified",
       "title": "Sharing second-round products across private templates in full Keccak-256 circuits",
       "targets": "MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-5083-3caba29817f6-2032feec11b6"
+      ],
       "report": "reports/pr-5102-64f1fa7fa0c2-6f5289e416ad.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52652321198",
-      "updatedAt": "2026-12-30T01:52:53.757Z",
+      "updatedAt": "2026-12-30T01:53:01.911Z",
       "commentId": 8205884160,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-30T01:16:53Z",
