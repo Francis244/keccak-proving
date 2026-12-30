@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Decoder fan-in two binary-polynomial RMFE packing of Keccak chi AND channels: width seven exact",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.xy lambda thm NeZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5110-b1215776925f-f210a889fe82.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52659644677",
-      "updatedAt": "2026-12-30T04:02:08.955Z",
+      "updatedAt": "2026-12-30T04:02:17.663Z",
       "commentId": 8208152394,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-30T03:04:13Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T04:02:17.663Z"
     },
     {
       "id": "pr-3645-7388756a2f75-fd27c7cd2f65",
