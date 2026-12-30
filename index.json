@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Joint Keccak-256 capacity chi vectors for k independent secret-capacity sponge users: exact 384k AND gates",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi lambda ite thm NeZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5114-ae57d9fd62df-f5bd4f4b7492.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52669522297",
-      "updatedAt": "2026-12-30T05:10:11.882Z",
+      "updatedAt": "2026-12-30T05:10:23.180Z",
       "commentId": 8208961176,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-30T03:42:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T05:10:23.180Z"
     },
     {
       "id": "pr-5120-c46912191280-21d29cd23794",
