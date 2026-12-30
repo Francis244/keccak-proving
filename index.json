@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "At least 200 coordinate-separable terms for the paired Keccak GKR terminal and a sharp 50-term residual bound",
       "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne CommRing.toRing MulZeroClass.toZero CommSemiring.toSemiring CommRing.toCommSemiring Distrib.toMul Distrib.toAdd Semiring.toAddCommMonoid",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-5136-9dd6e4d0ad9b-617a3eca0209.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52701046467",
-      "updatedAt": "2026-12-30T11:47:37.670Z",
+      "updatedAt": "2026-12-30T11:47:45.167Z",
       "commentId": 8218368191,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-30T10:42:52Z",
