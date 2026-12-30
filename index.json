@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "One affine read without carry bits for all 24 EthLib Keccak-f rounds and rigidity of cubic wire checks",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing NPow.toPow Monoid.toNPow Pi.instFintype CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Polynomial.natDegree",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5125-fc5673a6423c-69d29e6fbd1a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52678753651",
-      "updatedAt": "2026-12-30T06:57:46.956Z",
+      "updatedAt": "2026-12-30T06:58:01.142Z",
       "commentId": 8211805779,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-30T06:00:49Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T06:58:01.142Z"
     },
     {
       "id": "pr-3690-9042bd39ae8b-e99473e227b5",
