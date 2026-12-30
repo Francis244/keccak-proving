@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Three-round Keccak chi AND Reed-Muller proximity: exact distance four, radius one",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.pi EthLib.Cryptography.Models.KeccakBits.rho EthLib.Cryptography.Models.KeccakBits.theta",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5099-004d1f7803ef-52101e46386d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52652321198",
-      "updatedAt": "2026-12-30T01:48:48.074Z",
+      "updatedAt": "2026-12-30T01:48:57.767Z",
       "commentId": 8204374521,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-30T00:11:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T01:48:57.767Z"
     },
     {
       "id": "pr-5103-c39d5a231d3f-945804dddd70",
