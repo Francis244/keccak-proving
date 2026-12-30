@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "Keccak chi Beaver triple reuse exact frontier: reused mask leaks row, chi output recovers it, fresh masks hide it",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing EthLib.Cryptography.Hash.Keccak.State AddMonoidWithOne.toNatCast EthLib.Cryptography.Hash.Keccak.State.bit",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "previously rejected content cannot receive a fresh adjudication",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5095-655c2a5d4ce1-6c8cbe8523b0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52750318962",
-      "updatedAt": "2026-12-30T14:58:49.038Z",
+      "updatedAt": "2026-12-30T14:58:55.179Z",
       "commentId": 8224582971,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-29T23:36:25Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-30T14:58:55.179Z"
     },
     {
       "id": "pr-3734-95a242060df0-4b0a3df7368f",
