@@ -15,7 +15,7 @@
       "title": "At least 200 coordinate-separable terms for the paired Keccak GKR terminal and a sharp 50-term residual bound",
       "targets": "AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne CommRing.toRing MulZeroClass.toZero CommSemiring.toSemiring CommRing.toCommSemiring Distrib.toMul Distrib.toAdd Semiring.toAddCommMonoid",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "14445",
@@ -36,15 +36,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-5136-9dd6e4d0ad9b-617a3eca0209",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-5136-9dd6e4d0ad9b-617a3eca0209.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52750318962",
-      "updatedAt": "2026-12-30T16:00:54.973Z",
+      "updatedAt": "2026-12-30T16:01:03.281Z",
       "commentId": 8218368191,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-30T10:42:52Z",
