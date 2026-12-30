@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak chi correction weight is at most 640 of 1600, sharp: at most two AND terms fire per row slice (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.get EthLib.Cryptography.Hash.Keccak.chi lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5094-49e6333a790d-e67b746134d6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52642044575",
-      "updatedAt": "2026-12-30T00:13:54.818Z",
+      "updatedAt": "2026-12-30T00:14:03.777Z",
       "commentId": 8202508919,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-29T22:51:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T00:14:03.777Z"
     },
     {
       "id": "pr-5093-b39295cb9ab7-ec08a88a7d44",
