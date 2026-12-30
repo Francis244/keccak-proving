@@ -21,13 +21,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-5136-9dd6e4d0ad9b-617a3eca0209",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-4900-c8e9407ed5d6-620bf601b53b",
+            "points": "62",
+            "reason_excerpt": "The verified proof body uses #4900 beyond citation. It reuses the credited Wpair and T3 definitions, the coordinate types, the pivots and elimination lemmas, and the selected theorem. That theorem supplies the common minimum, the native 225-term upper bound and the characteristic-two chi-after-lambda identity. The new 200 lower bound and the exact 50-term residual bound are built on this framework, and #4900's own second exterior calculation is replaced rather than copied. The new projection and kernel argument is original to #5136, and #4900 is not credited for it. The reuse is more than rout",
+            "reason_hash": "561f83daa79d7d87f1a7eb0d80adceefcfcb9924cc8c531843c3d58892d4f803"
+          }
+        ],
+        "reason": "One eligible dependency, #4900, was verified as used in the proof body. It supplies the formal framework, the elimination lemmas and the native upper bound that #5136 builds on. This is well-supported substantive reuse beyond routine infrastructure, but the key new idea is the downstream's own, so the award is band 2. This uses 2 of the 3 allowed bands. The remaining reserve is not spent and returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-4900-c8e9407ed5d6-620bf601b53b"
       ],
       "report": "reports/pr-5136-9dd6e4d0ad9b-617a3eca0209.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52701046467",
-      "updatedAt": "2026-12-30T11:54:30.085Z",
+      "updatedAt": "2026-12-30T11:54:36.066Z",
       "commentId": 8218368191,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-30T10:42:52Z",
