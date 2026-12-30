@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "The quadratic Keccak-f[1600] batch check needs 160n bits even with nonlinear decoding",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing Function.Embedding CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Semiring.toAddCommMonoid Algebra.toModule",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5134-4105ed022d79-5f2ab1ff9874.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52690436185",
-      "updatedAt": "2026-12-30T08:53:43.379Z",
+      "updatedAt": "2026-12-30T08:53:47.496Z",
       "commentId": 8213868641,
       "githubAuthorId": 94739453,
       "prCreatedAt": "2026-12-30T07:39:16Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-30T08:53:47.496Z"
     },
     {
       "id": "pr-5133-af0dfad21334-fda514da3287",
