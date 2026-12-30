@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact EthLib Keccak absorbBlock capacity iff: lane untouched at every state iff rate below lane end (formal)",
       "targets": "EthLib.Cryptography.Hash.Keccak.State EthLib.Cryptography.Hash.Keccak.State.get EthLib.Cryptography.Hash.Keccak.Internal.absorbBlock",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5105-2e87586cabe8-b930ff443ee8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52654934167",
-      "updatedAt": "2026-12-30T02:28:26.610Z",
+      "updatedAt": "2026-12-30T02:28:33.254Z",
       "commentId": 8207069228,
       "githubAuthorId": 280397816,
       "prCreatedAt": "2026-12-30T01:57:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-30T02:28:33.254Z"
     },
     {
       "id": "pr-5106-f66e7f36960f-206a58dde5c8",
