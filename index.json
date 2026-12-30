@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "Exact modulo-bias frontier for Keccak digest range reduction: uniform iff the range divides the digest space",
       "targets": "Dvd.dvd EthLib.Cryptography.Hash.Keccak.DIGEST_LEN_256 lambda Name Candidate Valid Uniform fiber ite",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5152-8bf7df66b108-f300d22c4d84.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52750318962",
-      "updatedAt": "2026-12-30T13:48:56.440Z",
+      "updatedAt": "2026-12-30T13:49:01.655Z",
       "commentId": 8222292063,
       "githubAuthorId": 280396766,
       "prCreatedAt": "2026-12-30T13:22:36Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-30T13:49:01.655Z"
     },
     {
       "id": "pr-2586-ce29ecc0f87d-a13f1b1aaf81",
