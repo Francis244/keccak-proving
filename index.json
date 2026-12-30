@@ -21,13 +21,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-5102-64f1fa7fa0c2-6f5289e416ad",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-5083-3caba29817f6-2032feec11b6",
+            "points": "20",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure is demonstrated: the downstream proof uses the earlier direct-bound theorem and circuit witness, and adapts its product representations, span exchange and paired reconstruction to connect the refined construction to full digest outputs. These are construction-specific dependencies, not merely citations or imports. The bounded eligible excerpt establishes the earlier full-digest construction, while independently verified proof-body use and the downstream dependency description establish its actual role. Credit is limited to this integrated contrib",
+            "reason_hash": "0bc6d10d270daeb0db2dc31a7b88cbfdab0b48e3bada119a52f5b11b8802f78a"
+          }
+        ],
+        "reason": "Award two bands, totaling 20 points from the existing 30-point attribution reserve. The demonstrated reuse supports band2, but does not establish unusually strong impact warranting band3. The evidence identifies a substantive earlier construction and a distinct downstream refinement, rather than an artificial split or circular attribution. No component is counted twice. The remaining 10 reserve points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-5083-3caba29817f6-2032feec11b6"
       ],
       "report": "reports/pr-5102-64f1fa7fa0c2-6f5289e416ad.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52652321198",
-      "updatedAt": "2026-12-30T02:02:53.357Z",
+      "updatedAt": "2026-12-30T02:02:59.689Z",
       "commentId": 8205884160,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-30T01:16:53Z",
