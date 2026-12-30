@@ -15,7 +15,7 @@
       "title": "Sharing second-round products across private templates in full Keccak-256 circuits",
       "targets": "MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing",
       "status": "credited",
-      "points": "120",
+      "points": "130",
       "walletTotalPoints": {
         "impact_points": "381",
         "initial_points": "8243",
@@ -36,15 +36,15 @@
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "10",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-5102-64f1fa7fa0c2-6f5289e416ad",
-        "status": "provisional",
+        "status": "settled",
         "budget": 30,
         "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "20",
+        "returned_points": "10",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-5102-64f1fa7fa0c2-6f5289e416ad.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52669522297",
-      "updatedAt": "2026-12-30T04:52:39.847Z",
+      "updatedAt": "2026-12-30T04:52:50.452Z",
       "commentId": 8205884160,
       "githubAuthorId": 32936676,
       "prCreatedAt": "2026-12-30T01:16:53Z",
