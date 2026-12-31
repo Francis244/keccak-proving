@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Three Keccak rounds need exactly 960 width-five RMFE multiplications for all chi AND terms",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.pi EthLib.Cryptography.Models.KeccakBits.rho EthLib.Cryptography.Models.KeccakBits.theta",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5189-ec99a3e9ab3f-cd6e9386f746.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52852648883",
-      "updatedAt": "2026-12-31T02:23:26.259Z",
+      "updatedAt": "2026-12-31T02:23:32.627Z",
       "commentId": 8239174724,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-31T00:20:27Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-31T02:23:32.627Z"
     },
     {
       "id": "pr-2586-ce29ecc0f87d-a13f1b1aaf81",
