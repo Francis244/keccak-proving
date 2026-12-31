@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keccak GKR: one challenge power bank for the basis, modulus, skip and tail",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.xy EthLib.Cryptography.Models.KeccakBits.pi EthLib.Cryptography.Models.KeccakBits.rho EthLib.Cryptography.Models.KeccakBits.theta lambda PProd ite dite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5208-4b10acd27752-e81129c8e9d7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52865921945",
-      "updatedAt": "2026-12-31T05:48:00.154Z",
+      "updatedAt": "2026-12-31T05:48:07.284Z",
       "commentId": 8244981250,
       "githubAuthorId": 39459650,
       "prCreatedAt": "2026-12-31T04:28:24Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-31T05:48:07.284Z"
     },
     {
       "id": "pr-3664-d202a1025349-8aba9e40d859",
