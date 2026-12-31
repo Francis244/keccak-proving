@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Four products per column bit in a sumcheck for 24 EthLib Keccak theta layers",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing NPow.toPow Monoid.toNPow EthLib.Cryptography.Hash.Keccak.State CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5194-9d529645bf1b-490ce946cfaf.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52852648883",
-      "updatedAt": "2026-12-31T02:38:52.235Z",
+      "updatedAt": "2026-12-31T02:38:59.246Z",
       "commentId": 8240114278,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-31T01:03:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-31T02:38:59.246Z"
     },
     {
       "id": "pr-5189-ec99a3e9ab3f-cd6e9386f746",
