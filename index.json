@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "One width-five RMFE product recovers both polarities of the chi AND term, and width four cannot",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.xy lambda ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5191-b8f505c709c9-1614606fd9e7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52865921945",
-      "updatedAt": "2026-12-31T06:11:53.318Z",
+      "updatedAt": "2026-12-31T06:12:01.847Z",
       "commentId": 8239410258,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-31T00:31:28Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-31T06:12:01.847Z"
     },
     {
       "id": "pr-3756-6f3bc4c37907-778162d7eead",
