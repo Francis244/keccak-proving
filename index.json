@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Width-five chi-correlated RMFE product recovers the chi AND term after any one coefficient erasure, and width four cannot",
       "targets": "EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.chi EthLib.Cryptography.Models.KeccakBits.xy lambda ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5193-64ca38c31189-33ad16e54a9b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52865921945",
-      "updatedAt": "2026-12-31T06:35:02.489Z",
+      "updatedAt": "2026-12-31T06:35:09.436Z",
       "commentId": 8239765634,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-31T00:48:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-31T06:35:09.436Z"
     },
     {
       "id": "pr-5197-aec4121e189d-49b0d3fb9852",
