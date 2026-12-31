@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact register/iota GF(2) linear splice of pinned EthLib KeccakBits: LFSR iterate XOR transport, double iota collapse (formal)",
       "targets": "EthLib.Cryptography.Models.KeccakBits.Register EthLib.Cryptography.Models.KeccakBits.State EthLib.Cryptography.Models.KeccakBits.registerStep EthLib.Cryptography.Models.KeccakBits.iota EthLib.Cryptography.Models.KeccakBits.roundConstantBit",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-5198-04556491fc15-b470732f5e6f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/52865921945",
-      "updatedAt": "2026-12-31T04:09:13.404Z",
+      "updatedAt": "2026-12-31T04:09:22.899Z",
       "commentId": 8240629535,
       "githubAuthorId": 280398212,
       "prCreatedAt": "2026-12-31T01:29:24Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-31T04:09:22.899Z"
     },
     {
       "id": "pr-5195-3bed4b99b5d1-da306cabe647",
