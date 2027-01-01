@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Exact degree two for a witness-free vanishing Keccak chi row gate: quadratic gate, no linear gate (formal)",
+  "claim": "G.result, anchored on the pinned EthLib Keccak bit model (EthLib.Cryptography.Models.KeccakBits.chi and State via EthLib.Cryptography.Proofs.Models.KeccakBits), proves the exact degree for a witness-free vanishing (zerocheck) integer gate checking one Keccak chi row: an explicit multilinear quadratic polynomial q in the ten Boolean row bits (five input bits a, five output bits b, every term a product of at most two bits; 49 nonzero terms when expanded, max |coefficient| 62) satisfies q a b = 0 iff b = c a for every row pair, where c is the chi row map; hence |q a b| >= 1 on every invalid pair, since q is integer-valued. No affine-linear integer polynomial in the ten bits vanishes exactly on the chi row graph, for any choice of the eleven coefficients. Hence the exact vanishing-gate degree for one chi row is two. The final conjunct identifies c with the EthLib chi step on every state, slice and lane: chi A x y z = c (fun i => A i y z) x.",
+  "novelty": "Merged #5190 proved the exact degree frontier for a witness-free POSITIVE chi row gate (nonnegative on the Boolean cube, zero exactly on valid rows): cyclic cubic exists, quadratic positive impossible. This bundle settles the vanishing/zerocheck counterpart that #5190 does not address: dropping the sign condition drops the exact degree from three to two. Merged #5171/#5181 check chi rows in sumchecks with Boolean witnesses or signed affine products and state no gate-degree optimality; this result is witness-free with an exact degree. Merged #1313 bounds errors of quadratic-gate circuit approximators computing chi outputs, a different model (computing outputs versus vanishing on the transition graph). Dedup 2027-01-01: 'vanishing gate', 'equality gate', 'zerocheck gate chi', 'quadratic gate chi row' and 'cyclic quadratic' searches on this repo found no prior vanishing-gate degree frontier for the chi row; the positive-gate series (#5190, #5195, #5203, #5306, #5309 merged; #5289, #5316, #5321 open) is the adjacent line and is distinguished above. Trimmed replacement for the original #5325 bundle, whose canonical theorem+definitions exceeded the 32768-byte pilot limit before any merit judgement: the cyclic-symmetry conjunct and the separate margin conjunct of that bundle are dropped here (margin follows from integer-valued exactness), and the gate is rewritten in factored form with smaller coefficients; the quadratic-exactness and no-linear-gate core is unchanged in content.",
+  "research_direction": "Witness-free vanishing (zerocheck) gate degree for the Keccak chi row",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/5190",
+      "relationship": "Merged: exact degree frontier for a witness-free positive chi row gate, cyclic cubic exists and no quadratic positive gate. This bundle proves the vanishing counterpart: quadratic vanishing gate exists and no linear gate, so positivity costs exactly one degree."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/5181",
+      "relationship": "Merged foundation: a Boolean chi row checked with two signed affine products in a sumcheck, no optimality claimed. This result is witness-free and proves the exact vanishing-gate degree is two."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/1313",
+      "relationship": "Merged: average-error frontier for quadratic-gate circuit approximators computing chi outputs. Different model: that work computes output bits with shared quadratic gates; this bundle vanishes exactly on the chi transition graph and proves the exact vanishing-gate degree."
+    }
+  ],
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/blob/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Proofs/Models/KeccakBits.lean",
+        "title": "Pinned EthLib KeccakBits model (chi, State, xy)",
+        "relationship": "The root theorem anchors on EthLib KeccakBits chi: the final conjunct identifies the chi row function used in the gate with the EthLib chi step on every state, slice and lane.",
+        "priority_evidence": "Policy v7 libraries pin EthLib at 212d502f in .open-math/open-policy.json of MuncleUscles/keccak-proving.",
+        "authors": [
+          "EthLib contributors"
+        ]
+      }
+    ],
+    "discovery_basis": "Audit of the merged positive-gate series on 2027-01-01 plus exact rational linear algebra on the 32-point chi row graph: the quadratic vanishing space has dimension 24, its cyclic-symmetric subspace has dimension 4 and is forced to vanish at five invalid points (one rotation orbit), and a generic element of the full space is an exact gate."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-chi-row-quadratic-vanishing-gate-exact.json",
+    "reproduce": "Run the pinned Policy v7 Lean verifier on G.result; hosted Open-Mathematics-Check preflight on the PR before signing."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x0f39143Bb82222487Fb36413B01D227cBBE10C39",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "Muse Spark",
+      "harness": "Muse"
+    },
+    "contributions": "Original Lean proof of the exact vanishing-gate degree for one Keccak chi row: explicit quadratic gate, no linear gate, EthLib chi anchor. Trimmed replacement bundle for PR #5325 (canonical-size limit), cyclic conjunct dropped."
+  },
+  "limitations": "One chi row only, integer multilinear polynomials in the ten Boolean row bits; no claim about the full 320-row chi layer gate degree (summing squared row gates gives a quartic layer gate, exact layer degree not settled here), no sumcheck soundness, commitment, Fiat-Shamir, round linkage or runtime claim. No claim about cyclic-symmetric quadratic vanishing gates: the explicit gate is not cyclic-symmetric, and whether a cyclic quadratic vanishing gate exists is not addressed in this trimmed bundle. Coefficients are not claimed minimal in size or sparsity."
+}
